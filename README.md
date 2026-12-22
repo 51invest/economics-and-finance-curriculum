@@ -1,6 +1,6 @@
 # 51invest · 课程内容源
 
-> 目标 GitHub 仓库：`51invest/economics-and-finance-curriculum`（尚未创建远端、未 push）。本地目录与 `site-core` 同级，2026-12-22 本地目录拆分生成。
+> 对应 GitHub 仓库：`51invest/economics-and-finance-curriculum`。本地目录与 `site-core` 同级。
 > 许可证：CC BY 4.0（可免费商用，必须署名来源 51Invest 并注明修改）；第三方图片与数据遵循各仓台账登记的原始许可。本仓已公开。
 
 本仓承载课程分站 `curriculum.51invest.com` 的内容源。
