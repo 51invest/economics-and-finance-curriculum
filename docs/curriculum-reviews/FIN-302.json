@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "FIN-302",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "be8b70cc104ed475d49551838ce6b56be4027ea693696ee663d2e1fb5086bd1c",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against corporate finance: corporation and limited liability, financial decisions, shareholder wealth maximisation, profit versus value, stakeholders and ESG, agency problems, shareholder–manager and shareholder–creditor conflicts, corporate governance, boards and incentives, information asymmetry, signalling and pecking order, time value of money, compounding, annuities and perpetuities, growing perpetuity, bond pricing and yield to maturity, duration and convexity, dividend discount model and Gordon growth, ROE and sustainable growth, PVGO, relative valuation multiples, incremental cash flows, sunk and opportunity costs, working capital, free cash flow, NPV and IRR, multiple IRR and scale conflicts, payback and discounted payback, profitability index, terminal value, real options expansion abandonment delay switching, portfolio expected return and variance, covariance and correlation, diversification, efficient frontier, CAL and CML, CAPM, beta, security market line, market risk premium, multi-factor models and anomalies, capital structure, MM without and with taxes, tax shield, cost of equity, WACC, trade-off theory, financial distress, agency costs and free cash flow, pecking order, market timing, cost of capital estimation, APV, DCF and FCFE, divisional WACC, dividend irrelevance, dividend taxation, ex-dividend price, signalling, buybacks, stock dividends and splits, executive pay, mergers and acquisitions, synergies and takeover premium, payment and exchange ratio, takeover defences, antitrust, restructuring, bankruptcy priority, leveraged buyout, cash conversion cycle, inventory and receivables, supply-chain finance, ESG and fintech; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: Gordon dividend discount price and required-return sensitivity; project present value, NPV and IRR; terminal value sensitivity to perpetual growth; Sharpe ratio comparison; MM tax shield, levered value and cost of equity; WACC from market-value weights; dividend versus retention after-tax payoff; cash conversion cycle and receivables improvement."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

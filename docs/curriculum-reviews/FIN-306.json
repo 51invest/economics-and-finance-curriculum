@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "FIN-306",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "c67c0a57c1a4897feb36b3f4c9793e70e81216e4a2af74ef483d079efec2f98c",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against international finance and open-economy macro: balance of payments, current account, capital and financial accounts, saving–investment identity, nominal and real exchange rates, effective exchange rate, foreign-exchange market, arbitrage, purchasing-power parity, law of one price, Balassa–Samuelson, covered and uncovered interest parity, carry trade, forward-premium puzzle, Fisher effect, flexible-price monetary model, Dornbusch overshooting, portfolio balance, news, microstructure, Marshall–Lerner condition, J-curve, absorption approach, expenditure switching and reducing, pass-through, global value chains, Mundell–Fleming, IS-LM-BP, trilemma, policy assignment, sterilised intervention, reserves, currency crises, first- and second-generation models, sudden stop, balance-sheet mismatch, IMF conditionality, regional financial arrangements, global financial cycle, push and pull factors, dollar cycle, Triffin dilemma, macroprudential policy, capital-flow management, global imbalances, international monetary system, CBDC, stablecoins, carbon border adjustment, trade fragmentation; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: PPP-implied and real exchange rates; CIP forward rate and forward premium; Dornbusch overshooting; Marshall–Lerner and J-curve trade balance; open-economy multiplier with import leakage; reserve adequacy ratios; external debt and NFA dynamics; Fisher effect and relative PPP depreciation."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

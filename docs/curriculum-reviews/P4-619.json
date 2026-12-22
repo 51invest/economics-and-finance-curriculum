@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-619",
+  "reviewedAt": "2026-12-22",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "ab570ab9413a0999b575677bad8385cab17fa73c15f51fcdf7399eb72f776076",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, core concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts, answers, rubrics and common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, mechanisms and formula conditions checked against standard graduate literature in Global Economic Governance, Trade Rules and Financial Architecture: comparative advantage, revealed comparative advantage, global value chain, trade in value added, rules of origin, tariff incidence, deadweight loss, non-tariff barrier, effective rate of protection, terms of trade, regional trade agreement, rules of origin, trade diversion, industrial policy, subsidy discipline, impossible trinity, fixed exchange rate, foreign reserves, capital controls, sterilised intervention, balance of payments, current account, sovereign debt sustainability, IMF conditionality, debt restructuring, Bretton Woods institutions, Special Drawing Rights, multilateral development banks; examples are self-contained teaching constructions, not official statistics or investment advice."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All 8 calculation answers recomputed and checked for zh/en numeric-token alignment; every formula is KaTeX-compatible and every numeric claim is paired with its assumptions and units."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section counts, display-math counts and paragraph structure; every item, title, outcome and statement is bilingual."
+    },
+    {
+      "id": "P6",
+      "name": "图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified open-licence photos from docs/photo-register.json with alt text, captions and credits; no remote image embeds; pages build with shared Base and pass formula checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

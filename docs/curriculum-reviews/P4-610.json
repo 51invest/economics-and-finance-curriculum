@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-610",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "f45afad901b56b233c3bb3a79b3b6348b779698d57d8e14dfa674d0a586cb6f6",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral development, institutions and political economy: poverty traps, big push, structural transformation, Lewis dual economy, Lewis turning point, Harris–Todaro, Great Divergence, growth miracle, growth diagnostics, poverty line, headcount ratio, poverty gap, FGT index, multidimensional poverty, HDI, Gini coefficient, institutions, North, property rights, contract theory, transaction costs, inclusive institutions, extractive institutions, Acemoglu–Robinson, colonial origins, settler mortality, institutional reversal, LLSV, common law, civil law, state capacity, fiscal capacity, war and state formation, Tilly, Besley–Persson, Ostrom, commons, path dependence, critical juncture, institutional measurement, WGI, Polity, V-Dem, institutional transplantation, collective action, Olson, free riding, selective incentives, interest groups, lobbying, rent-seeking, Tullock, regulatory capture, Stigler, state capture, Meltzer–Richard, median-voter theorem, single-peaked preferences, party competition, Downs, political budget cycle, veto players, Tsebelis, time inconsistency, Kydland–Prescott, central-bank independence, corruption, principal–agent, Niskanen, Washington Consensus, policy feedback, development aid, ODA, two-gap model, Sachs, Easterly, conditionality, Paris Declaration, aid effectiveness, RCT, J-PAL, IPA, internal validity, external validity, pre-registration, cluster randomisation, design effect, ITT, LATE, informed consent, IRB, cash transfer, CCT, microfinance, deworming, cost-effectiveness, GiveDirectly, Deworm the World, tax capacity, tax/GDP, Laffer curve, optimal taxation, Mirrlees, tax administration, third-party reporting, e-invoicing, tax gap, informal economy, fiscal federalism, decentralisation, transfers, Tiebout, common pool, soft budget constraint, land finance, public goods, non-excludable, non-rival, free riding, Lindahl, Samuelson condition, Pigouvian tax, Coase theorem, DPI, global public goods, culture, social norms, trust, trust game, social capital, Putnam, Weber, Protestant ethic, Hofstede, religion, kinship, gender norms, social-norm intervention, cultural persistence, WVS, inequality, Lorenz curve, quantile shares, Kuznets curve, Piketty r>g, skill-biased technological change, intergenerational income elasticity, inequality of opportunity, Roemer, redistribution, UBI, negative income tax, progressive tax, wealth tax, inheritance tax, social mobility, global inequality, climate externality, tragedy of the commons, Hardin, social cost of carbon, SCC, discount rate, Ramsey formula, tipping point, Stern Review, Nordhaus DICE, integrated assessment model, carbon budget, Paris Agreement, NDC, IPCC, carbon tax, ETS, EU ETS, China national ETS, CCER, carbon leakage, CBAM, carbon border adjustment, carbon removal, green finance, green bond, ESG, TCFD, NGFS, climate finance, Green Climate Fund, Loss and Damage Fund, just transition, carbon dividend, climate club, climate justice, intergenerational justice, sustainable development, SDGs, green growth, circular economy, learning curve; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: poverty gap index; compound growth and doubling time; Meltzer–Richard redistributive tax; RCT treatment effect, LATE and design effect; tax/GDP, revenue growth and transfer dependence; trust game payoffs; Gini coefficient and intergenerational transmission; social cost of carbon, residual external cost and carbon-tax revenue."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

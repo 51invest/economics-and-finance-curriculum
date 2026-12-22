@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "M3-505",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "40e9a7a929707aa2917ac8000e4fe56755ebdddc36205e20a89ae5715c3687f8",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against econometrics II: potential outcomes, ATE, ATT, LATE, ITT, selection bias, identification, randomisation, instrumental variables, relevance, exogeneity, exclusion, monotonicity, 2SLS, Wald estimator, weak instruments, Anderson–Rubin, overidentification, Sargan, Hansen J, panel data, fixed effects, random effects, within transformation, Hausman test, correlated random effects, clustered standard errors, two-way clustering, wild cluster bootstrap, dynamic panel, Nickell bias, Arellano–Bond, system GMM, difference GMM, Hansen J, AR(2), difference-in-differences, parallel trends, event study, staggered treatment, two-way fixed effects, negative weights, Goodman-Bacon, Callaway–Sant’Anna, Sun–Abraham, stacked DID, synthetic DID, regression discontinuity, sharp RDD, fuzzy RDD, McCrary test, bandwidth, matching, propensity score, IPW, AIPW, balance tests, synthetic control, placebo, pre-registration, pre-analysis plan, power, minimum detectable effect, multiple testing, FDR, Bonferroni, external validity, machine learning, LASSO, post-double-selection, double machine learning, causal forests, text data, spatial data, Conley standard errors, reproducibility, open science; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: IV Wald estimator and weak-instrument F; panel DID; Nickell bias under FE and dynamic panels; event-study abnormal return and CAR; RDD cutoff jump and relative effect; ITT, compliance and LATE; minimum detectable effect and power; multiple testing and false discovery proportion."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

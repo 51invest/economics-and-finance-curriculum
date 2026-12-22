@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-607",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "9b1e0ec27a5f26722b60a92ebd21946424de03970eaeb007989e1fc76e903f4e",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral research methods, writing and ethics: research questions, contributions, hypotheses, systematic literature review, PRISMA, meta-analysis, theoretical framework, research design, RCT, natural experiment, IV, RDD, DID, synthetic control, structural models, internal and external validity, data sources, data cleaning, measurement, missing data, winsorising, power analysis, minimum detectable effect, design effect, pre-analysis plan, pre-registration, AEA RCT Registry, OSF, econometric method choice, robustness, placebo, sensitivity, Oster, Rosenbaum, Manski, Rambachan–Roth, specification curve, multiple testing, economic significance, effect size, confidence interval, paper structure, abstract, introduction, contribution statement, IMRaD, tables and figures, citation styles, journal submission, cover letter, response letter, peer review, academic integrity, plagiarism, fabrication, falsification, duplicate publication, salami slicing, authorship, ICMJE, CRediT, conflicts of interest, retraction, informed consent, IRB, de-identification, k-anonymity, differential privacy, synthetic data, GDPR, PIPL, AI writing, LLM disclosure, hallucination, fake citations, cost–benefit analysis, CBA, net present value, benefit–cost ratio, IRR, discount rate, cost-effectiveness analysis, CEA, QALY, DALY, policy memo, policy brief, implementation, political economy, data management plan, codebook, version control, Git, GitHub, README, replication package, Docker, renv, conda, registered reports, open data, open code, open access, preprint, FAIR, replication crisis, Many Labs, Reproducibility Project, TOP Guidelines, research agenda, collaboration, interdisciplinarity, conferences, job market, job-market paper, flyout, tenure, grant application, NSFC, ERC, NSF, h-index, research impact, policy translation, academic service, work–life balance; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: PRISMA inclusion rate; sample size for a proportion; coefficient percentage change; abstract and introduction word shares; plagiarism similarity; cost–benefit net benefit and BCR; replication rate and attenuation share; h-index."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

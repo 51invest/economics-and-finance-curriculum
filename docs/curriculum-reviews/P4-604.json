@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-604",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "3b345564733677485b20caf92892cef956207580b707fc5e9e1687f1fadc4b9f",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral macroeconomics II: heterogeneous agents, incomplete markets, precautionary saving, buffer-stock saving, hand-to-mouth households, marginal propensities to consume, MPC heterogeneity, Krusell–Smith, HANK, distributional effects of monetary policy, financial frictions, agency costs, external-finance premium, net worth, collateral constraints, Kiyotaki–Moore, financial accelerator, Bernanke–Gertler, leverage, deleveraging, Fisher debt deflation, balance-sheet recession, banks, money creation, Diamond–Dybvig, bank runs, deposit insurance, lender of last resort, Basel III, capital adequacy, leverage ratio, LCR, NSFR, shadow banking, wealth-management products, trusts, P2P, local financing vehicles, asset-management rules, systemic risk, macroprudential policy, CCyB, G-SIB, LTV, DTI, MPA, two pillars, fiscal policy, fiscal multipliers, automatic stabilisers, Ricardian equivalence, debt dynamics, r−g, primary surplus, fiscal reaction function, Bohn, fiscal sustainability, sovereign debt crisis, debt monetisation, inflation tax, fiscal dominance, MMT, permanent income, life cycle, consumption smoothing, Tobin’s q, adjustment costs, consumption CAPM, equity-premium puzzle, Mehra–Prescott, habit formation, long-run risk, unemployment, natural rate, Beveridge curve, search and matching, Mortensen–Pissarides, matching function, market tightness, Nash bargaining, unemployment insurance, Baily–Chetty, minimum wage, employment protection, Mundell–Fleming, trilemma, interest parity, PPP, Balassa–Samuelson, overshooting, J-curve, global imbalances, saving glut, sudden stop, global financial cycle, Triffin dilemma, RMB internationalisation, Taylor rule, zero lower bound, QE, forward guidance, time inconsistency, Kydland–Prescott, Barro–Gordon, rational inattention, macroprudential policy, HANK, climate macro, global shocks; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: MPC heterogeneity and transfer effects; leverage and asset-price shocks; bank capital loss and capital ratio; debt/GDP dynamics and primary balance; permanent-income consumption smoothing; steady-state unemployment; real interest rates and relative PPP; Taylor-rule policy rate."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

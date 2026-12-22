@@ -1,0 +1,986 @@
+{
+  "schema": "curriculum-lab-map/v1",
+  "generatedAt": "2026-12-22",
+  "policyZh": "每门硕士/博士课程（L3/L4 全部 26 门）与本科方法/数据课（8 门）至少映射 1 个可复算数据实验；数据实验文档位于 docs/data-verification/labs/，对应 12 幅核验图表 CHART-001—012 与 2026-10-30 快照。",
+  "policyEn": "Every graduate course (all 26 at L3/L4) and undergraduate methods/data course (8) maps to at least one reproducible data lab; lab guides live in docs/data-verification/labs/ and correspond to the 12 verified charts CHART-001–012 and the 2026-10-30 snapshots.",
+  "scope": {
+    "graduate": "all L3/L4 courses (26)",
+    "undergraduate": "methods/data courses (8): L0-03, L0-05, L1-08, L1-09, L1-16, ECO-303, FIN-304, CAP-401"
+  },
+  "stats": {
+    "courses": 42,
+    "graduateCourses": 34,
+    "undergraduateCourses": 8,
+    "labs": 24,
+    "labsUsed": 24,
+    "minLabsPerCourse": 1
+  },
+  "courses": [
+    {
+      "id": "L0-03",
+      "level": "L0",
+      "stage": "L0",
+      "titleZh": "概率统计与数据素养",
+      "titleEn": "Probability, Statistics and Data Literacy",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-03",
+        "LAB-19"
+      ]
+    },
+    {
+      "id": "L0-05",
+      "level": "L0",
+      "stage": "L0",
+      "titleZh": "学术写作、资料检索与数据工具",
+      "titleEn": "Academic Writing, Research Sources and Data Tools",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-01",
+        "LAB-02"
+      ]
+    },
+    {
+      "id": "L1-08",
+      "level": "L1",
+      "stage": "L1",
+      "titleZh": "数理统计与经济应用",
+      "titleEn": "Mathematical Statistics with Economic Applications",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-05",
+        "LAB-13"
+      ]
+    },
+    {
+      "id": "L1-09",
+      "level": "L1",
+      "stage": "L1",
+      "titleZh": "计量经济学导论",
+      "titleEn": "Introduction to Econometrics",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-01",
+        "LAB-07"
+      ]
+    },
+    {
+      "id": "L1-16",
+      "level": "L1",
+      "stage": "L1",
+      "titleZh": "经济学中的 Python 与数据分析",
+      "titleEn": "Python and Data Analysis for Economics",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-03",
+        "LAB-11"
+      ]
+    },
+    {
+      "id": "ECO-303",
+      "level": "L2",
+      "stage": "L2",
+      "titleZh": "计量经济学 I：回归与因果推断",
+      "titleEn": "Econometrics I: Regression and Causal Inference",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-05",
+        "LAB-07",
+        "LAB-13"
+      ]
+    },
+    {
+      "id": "FIN-304",
+      "level": "L2",
+      "stage": "L2",
+      "titleZh": "金融计量与实证方法",
+      "titleEn": "Financial Econometrics and Empirical Methods",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-15",
+        "LAB-16"
+      ]
+    },
+    {
+      "id": "CAP-401",
+      "level": "L2",
+      "stage": "L2",
+      "titleZh": "经济与金融综合案例与论文设计",
+      "titleEn": "Applied Case Studies and Research Design in Economics and Finance",
+      "scope": "undergraduate-methods",
+      "labIds": [
+        "LAB-01",
+        "LAB-09",
+        "LAB-23"
+      ]
+    },
+    {
+      "id": "M3-501",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "微观经济学 II：一般均衡与福利",
+      "titleEn": "Microeconomics II: General Equilibrium and Welfare",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07"
+      ]
+    },
+    {
+      "id": "M3-502",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "信息、契约与产业组织前沿",
+      "titleEn": "Information, Contracts and IO Frontiers",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07"
+      ]
+    },
+    {
+      "id": "M3-503",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "宏观经济学 II：动态一般均衡",
+      "titleEn": "Macroeconomics II: Dynamic General Equilibrium",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-03"
+      ]
+    },
+    {
+      "id": "M3-504",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "宏观经济学 III：增长、金融摩擦与政策",
+      "titleEn": "Macroeconomics III: Growth, Financial Frictions and Policy",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-03",
+        "LAB-09"
+      ]
+    },
+    {
+      "id": "M3-505",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "计量经济学 II：面板、工具变量与政策评估",
+      "titleEn": "Econometrics II: Panel Data, Instrumental Variables and Policy Evaluation",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-05",
+        "LAB-06",
+        "LAB-07",
+        "LAB-19"
+      ]
+    },
+    {
+      "id": "M3-506",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "计量经济学 III：时间序列与预测",
+      "titleEn": "Econometrics III: Time Series and Forecasting",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-03",
+        "LAB-04"
+      ]
+    },
+    {
+      "id": "M3-507",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "高级金融经济学",
+      "titleEn": "Advanced Financial Economics",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-09"
+      ]
+    },
+    {
+      "id": "M3-508",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "宏观金融与金融稳定",
+      "titleEn": "Macro-Finance and Financial Stability",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-03",
+        "LAB-09",
+        "LAB-13"
+      ]
+    },
+    {
+      "id": "M3-509",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "金融计量与高频数据",
+      "titleEn": "Financial Econometrics and High-Frequency Data",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-15",
+        "LAB-16"
+      ]
+    },
+    {
+      "id": "M3-510",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "国际金融与汇率",
+      "titleEn": "International Finance and Exchange Rates",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07",
+        "LAB-13",
+        "LAB-14"
+      ]
+    },
+    {
+      "id": "M3-511",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "发展经济学：制度、增长与政治经济学",
+      "titleEn": "Development Economics: Institutions, Growth and Political Economy",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-19",
+        "LAB-20",
+        "LAB-23"
+      ]
+    },
+    {
+      "id": "M3-512",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "经济史高级专题：大分流与长期增长",
+      "titleEn": "Advanced Economic History: The Great Divergence and Long-Run Growth",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07",
+        "LAB-08",
+        "LAB-19"
+      ]
+    },
+    {
+      "id": "M3-513",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "数字经济、平台与竞争政策",
+      "titleEn": "Digital Economy, Platforms and Competition Policy",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07",
+        "LAB-21"
+      ]
+    },
+    {
+      "id": "M3-514",
+      "level": "L3",
+      "stage": "L3",
+      "titleZh": "能源环境气候经济学",
+      "titleEn": "Energy, Environmental and Climate Economics",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-11",
+        "LAB-12",
+        "LAB-23",
+        "LAB-24"
+      ]
+    },
+    {
+      "id": "P4-601",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士微观经济学 I：机制设计与信息",
+      "titleEn": "Doctoral Micro I: Mechanism Design and Information",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-19"
+      ]
+    },
+    {
+      "id": "P4-602",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士微观经济学 II：匹配、网络与市场设计",
+      "titleEn": "Doctoral Micro II: Matching, Networks and Market Design",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-05"
+      ]
+    },
+    {
+      "id": "P4-603",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士宏观经济学 I：现代周期与增长",
+      "titleEn": "Doctoral Macro I: Modern Cycles and Growth",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-03",
+        "LAB-07"
+      ]
+    },
+    {
+      "id": "P4-604",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士宏观经济学 II：异质性主体、金融摩擦与政策",
+      "titleEn": "Doctoral Macro II: Heterogeneous Agents, Frictions and Policy",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-03",
+        "LAB-09"
+      ]
+    },
+    {
+      "id": "P4-605",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士计量经济学 I：非参数与识别",
+      "titleEn": "Doctoral Econometrics I: Nonparametrics and Identification",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07",
+        "LAB-08",
+        "LAB-19",
+        "LAB-20"
+      ]
+    },
+    {
+      "id": "P4-606",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士计量经济学 II：前沿计量与机器学习",
+      "titleEn": "Doctoral Econometrics II: Frontiers and Machine Learning",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-09",
+        "LAB-10",
+        "LAB-21",
+        "LAB-22"
+      ]
+    },
+    {
+      "id": "P4-607",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "经济研究方法、学术写作与伦理",
+      "titleEn": "Research Methods, Academic Writing and Ethics",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-17",
+        "LAB-18"
+      ]
+    },
+    {
+      "id": "P4-608",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "金融经济学博士专题",
+      "titleEn": "Doctoral Topics in Financial Economics",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-09",
+        "LAB-10"
+      ]
+    },
+    {
+      "id": "P4-609",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "货币、银行与金融稳定博士专题",
+      "titleEn": "Doctoral Topics in Money, Banking and Stability",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-03",
+        "LAB-09",
+        "LAB-13"
+      ]
+    },
+    {
+      "id": "P4-610",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "发展、制度与政治经济学博士专题",
+      "titleEn": "Doctoral Topics in Development, Institutions and Political Economy",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-19",
+        "LAB-20",
+        "LAB-23",
+        "LAB-24"
+      ]
+    },
+    {
+      "id": "P4-611",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "经济史与思想史博士专题",
+      "titleEn": "Doctoral Topics in Economic History and Thought",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-07",
+        "LAB-08",
+        "LAB-15",
+        "LAB-16"
+      ]
+    },
+    {
+      "id": "P4-612",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "博士论文开题、研讨与独立研究",
+      "titleEn": "Dissertation Proposal, Workshop and Independent Research",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-23"
+      ]
+    },
+    {
+      "id": "P4-613",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "AI 与研究可复现性",
+      "titleEn": "AI for Reproducible Research",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-09",
+        "LAB-10"
+      ]
+    },
+    {
+      "id": "P4-614",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "气候经济学与转型金融",
+      "titleEn": "Climate Economics and Transition Finance",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-11",
+        "LAB-12",
+        "LAB-23",
+        "LAB-24"
+      ]
+    },
+    {
+      "id": "P4-615",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "数字经济、平台与机制设计",
+      "titleEn": "Digital Economy, Platforms and Market Design",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-03",
+        "LAB-07",
+        "LAB-19"
+      ]
+    },
+    {
+      "id": "P4-616",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "卫生经济学与政策评估",
+      "titleEn": "Health Economics and Policy Evaluation",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-05",
+        "LAB-06",
+        "LAB-19",
+        "LAB-20"
+      ]
+    },
+    {
+      "id": "P4-617",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "家庭金融、行为与养老储蓄",
+      "titleEn": "Household Finance, Behaviour and Retirement Saving",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-03",
+        "LAB-09",
+        "LAB-17",
+        "LAB-19"
+      ]
+    },
+    {
+      "id": "P4-618",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "风险度量、压力测试与金融监管",
+      "titleEn": "Risk Measurement, Stress Testing and Financial Regulation",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-09",
+        "LAB-10"
+      ]
+    },
+    {
+      "id": "P4-619",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "全球经济治理、贸易规则与金融架构",
+      "titleEn": "Global Economic Governance, Trade Rules and Financial Architecture",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-13",
+        "LAB-14",
+        "LAB-23",
+        "LAB-24"
+      ]
+    },
+    {
+      "id": "P4-620",
+      "level": "L4",
+      "stage": "L4",
+      "titleZh": "研究转化、政策沟通与开放科学",
+      "titleEn": "Research Translation, Policy Communication and Open Science",
+      "scope": "graduate",
+      "labIds": [
+        "LAB-01",
+        "LAB-02",
+        "LAB-17",
+        "LAB-18"
+      ]
+    }
+  ],
+  "labs": [
+    {
+      "id": "LAB-01",
+      "chartId": "CHART-001",
+      "titleZh": "美国期限结构：数据核对与描述统计",
+      "titleEn": "CHART-001: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "markdown": "docs/data-verification/labs/LAB-01.md",
+      "courses": [
+        "L0-05",
+        "L1-09",
+        "FIN-304",
+        "CAP-401",
+        "M3-506",
+        "M3-507",
+        "M3-508",
+        "M3-509",
+        "P4-604",
+        "P4-607",
+        "P4-608",
+        "P4-609",
+        "P4-612",
+        "P4-613",
+        "P4-615",
+        "P4-618",
+        "P4-620"
+      ]
+    },
+    {
+      "id": "LAB-02",
+      "chartId": "CHART-001",
+      "titleZh": "美国期限结构：可视化复算与稳健性检查",
+      "titleEn": "CHART-001: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "markdown": "docs/data-verification/labs/LAB-02.md",
+      "courses": [
+        "L0-05",
+        "FIN-304",
+        "M3-506",
+        "M3-509",
+        "P4-607",
+        "P4-608",
+        "P4-612",
+        "P4-613",
+        "P4-618",
+        "P4-620"
+      ]
+    },
+    {
+      "id": "LAB-03",
+      "chartId": "CHART-002",
+      "titleZh": "美国通胀与政策利率：数据核对与描述统计",
+      "titleEn": "CHART-002: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-03.md",
+      "courses": [
+        "L0-03",
+        "L1-16",
+        "M3-503",
+        "M3-504",
+        "M3-506",
+        "M3-508",
+        "P4-603",
+        "P4-604",
+        "P4-609",
+        "P4-615",
+        "P4-617"
+      ]
+    },
+    {
+      "id": "LAB-04",
+      "chartId": "CHART-002",
+      "titleZh": "美国通胀与政策利率：可视化复算与稳健性检查",
+      "titleEn": "CHART-002: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-04.md",
+      "courses": [
+        "M3-506"
+      ]
+    },
+    {
+      "id": "LAB-05",
+      "chartId": "CHART-003",
+      "titleZh": "失业与通胀：数据核对与描述统计",
+      "titleEn": "CHART-003: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+      "markdown": "docs/data-verification/labs/LAB-05.md",
+      "courses": [
+        "L1-08",
+        "ECO-303",
+        "M3-505",
+        "P4-602",
+        "P4-616"
+      ]
+    },
+    {
+      "id": "LAB-06",
+      "chartId": "CHART-003",
+      "titleZh": "失业与通胀：可视化复算与稳健性检查",
+      "titleEn": "CHART-003: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+      "markdown": "docs/data-verification/labs/LAB-06.md",
+      "courses": [
+        "M3-505",
+        "P4-616"
+      ]
+    },
+    {
+      "id": "LAB-07",
+      "chartId": "CHART-004",
+      "titleZh": "工业生产与铜：数据核对与描述统计",
+      "titleEn": "CHART-004: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+      "markdown": "docs/data-verification/labs/LAB-07.md",
+      "courses": [
+        "L1-09",
+        "ECO-303",
+        "M3-501",
+        "M3-502",
+        "M3-505",
+        "M3-510",
+        "M3-512",
+        "M3-513",
+        "P4-603",
+        "P4-605",
+        "P4-611",
+        "P4-615"
+      ]
+    },
+    {
+      "id": "LAB-08",
+      "chartId": "CHART-004",
+      "titleZh": "工业生产与铜：可视化复算与稳健性检查",
+      "titleEn": "CHART-004: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+      "markdown": "docs/data-verification/labs/LAB-08.md",
+      "courses": [
+        "M3-512",
+        "P4-605",
+        "P4-611"
+      ]
+    },
+    {
+      "id": "LAB-09",
+      "chartId": "CHART-005",
+      "titleZh": "黄金与实际利率：数据核对与描述统计",
+      "titleEn": "CHART-005: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "markdown": "docs/data-verification/labs/LAB-09.md",
+      "courses": [
+        "CAP-401",
+        "M3-504",
+        "M3-507",
+        "M3-508",
+        "P4-604",
+        "P4-606",
+        "P4-608",
+        "P4-609",
+        "P4-613",
+        "P4-617",
+        "P4-618"
+      ]
+    },
+    {
+      "id": "LAB-10",
+      "chartId": "CHART-005",
+      "titleZh": "黄金与实际利率：可视化复算与稳健性检查",
+      "titleEn": "CHART-005: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "markdown": "docs/data-verification/labs/LAB-10.md",
+      "courses": [
+        "P4-606",
+        "P4-608",
+        "P4-613",
+        "P4-618"
+      ]
+    },
+    {
+      "id": "LAB-11",
+      "chartId": "CHART-006",
+      "titleZh": "原油与库存：数据核对与描述统计",
+      "titleEn": "CHART-006: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+      "markdown": "docs/data-verification/labs/LAB-11.md",
+      "courses": [
+        "L1-16",
+        "M3-514",
+        "P4-614"
+      ]
+    },
+    {
+      "id": "LAB-12",
+      "chartId": "CHART-006",
+      "titleZh": "原油与库存：可视化复算与稳健性检查",
+      "titleEn": "CHART-006: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+      "markdown": "docs/data-verification/labs/LAB-12.md",
+      "courses": [
+        "M3-514",
+        "P4-614"
+      ]
+    },
+    {
+      "id": "LAB-13",
+      "chartId": "CHART-007",
+      "titleZh": "汇率与美欧利率差：数据核对与描述统计",
+      "titleEn": "CHART-007: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "markdown": "docs/data-verification/labs/LAB-13.md",
+      "courses": [
+        "L1-08",
+        "ECO-303",
+        "M3-508",
+        "M3-510",
+        "P4-609",
+        "P4-619"
+      ]
+    },
+    {
+      "id": "LAB-14",
+      "chartId": "CHART-007",
+      "titleZh": "汇率与美欧利率差：可视化复算与稳健性检查",
+      "titleEn": "CHART-007: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "markdown": "docs/data-verification/labs/LAB-14.md",
+      "courses": [
+        "M3-510",
+        "P4-619"
+      ]
+    },
+    {
+      "id": "LAB-15",
+      "chartId": "CHART-008",
+      "titleZh": "白银与工业活动：数据核对与描述统计",
+      "titleEn": "CHART-008: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/ip_silver.json",
+      "markdown": "docs/data-verification/labs/LAB-15.md",
+      "courses": [
+        "FIN-304",
+        "M3-509",
+        "P4-611"
+      ]
+    },
+    {
+      "id": "LAB-16",
+      "chartId": "CHART-008",
+      "titleZh": "白银与工业活动：可视化复算与稳健性检查",
+      "titleEn": "CHART-008: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/ip_silver.json",
+      "markdown": "docs/data-verification/labs/LAB-16.md",
+      "courses": [
+        "FIN-304",
+        "M3-509",
+        "P4-611"
+      ]
+    },
+    {
+      "id": "LAB-17",
+      "chartId": "CHART-009",
+      "titleZh": "黄金白银相对变化：数据核对与描述统计",
+      "titleEn": "CHART-009: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
+      "markdown": "docs/data-verification/labs/LAB-17.md",
+      "courses": [
+        "P4-607",
+        "P4-617",
+        "P4-620"
+      ]
+    },
+    {
+      "id": "LAB-18",
+      "chartId": "CHART-009",
+      "titleZh": "黄金白银相对变化：可视化复算与稳健性检查",
+      "titleEn": "CHART-009: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
+      "markdown": "docs/data-verification/labs/LAB-18.md",
+      "courses": [
+        "P4-607",
+        "P4-620"
+      ]
+    },
+    {
+      "id": "LAB-19",
+      "chartId": "CHART-010",
+      "titleZh": "主要经济体通胀比较：数据核对与描述统计",
+      "titleEn": "CHART-010: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+      "markdown": "docs/data-verification/labs/LAB-19.md",
+      "courses": [
+        "L0-03",
+        "M3-505",
+        "M3-511",
+        "M3-512",
+        "P4-601",
+        "P4-605",
+        "P4-610",
+        "P4-615",
+        "P4-616",
+        "P4-617"
+      ]
+    },
+    {
+      "id": "LAB-20",
+      "chartId": "CHART-010",
+      "titleZh": "主要经济体通胀比较：可视化复算与稳健性检查",
+      "titleEn": "CHART-010: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+      "markdown": "docs/data-verification/labs/LAB-20.md",
+      "courses": [
+        "M3-511",
+        "P4-605",
+        "P4-610",
+        "P4-616"
+      ]
+    },
+    {
+      "id": "LAB-21",
+      "chartId": "CHART-011",
+      "titleZh": "欧元区通胀与利率：数据核对与描述统计",
+      "titleEn": "CHART-011: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-21.md",
+      "courses": [
+        "M3-513",
+        "P4-606"
+      ]
+    },
+    {
+      "id": "LAB-22",
+      "chartId": "CHART-011",
+      "titleZh": "欧元区通胀与利率：可视化复算与稳健性检查",
+      "titleEn": "CHART-011: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-22.md",
+      "courses": [
+        "P4-606"
+      ]
+    },
+    {
+      "id": "LAB-23",
+      "chartId": "CHART-012",
+      "titleZh": "玉米与能源价格：数据核对与描述统计",
+      "titleEn": "CHART-012: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
+      "markdown": "docs/data-verification/labs/LAB-23.md",
+      "courses": [
+        "CAP-401",
+        "M3-511",
+        "M3-514",
+        "P4-610",
+        "P4-612",
+        "P4-614",
+        "P4-619"
+      ]
+    },
+    {
+      "id": "LAB-24",
+      "chartId": "CHART-012",
+      "titleZh": "玉米与能源价格：可视化复算与稳健性检查",
+      "titleEn": "CHART-012: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
+      "markdown": "docs/data-verification/labs/LAB-24.md",
+      "courses": [
+        "M3-514",
+        "P4-610",
+        "P4-614",
+        "P4-619"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "FIN-304",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "8b8f856bbe68a410b5ff8d3c5f91666606a03cdd1b5d7ac2cb19992544d61f4a",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against financial econometrics: financial data types, cross-section, time series, panel, high-frequency, simple and log returns, annualisation, volatility clustering, fat tails, leverage effect, stationarity, spurious regression, research design, endogeneity, OLS, Gauss–Markov, R², adjusted R², omitted-variable bias, multicollinearity, heteroskedasticity, autocorrelation, White standard errors, Newey–West HAC, clustered standard errors, dummy variables, interactions, fixed effects, CAPM regression, event studies, AR, MA, ARMA, ACF, PACF, Ljung–Box, AIC, BIC, unit root, ADF, KPSS, random walk, cointegration, error-correction model, ARCH, GARCH, persistence, unconditional variance, EWMA, realised volatility, implied volatility, volatility smile, VIX, volatility risk premium, VaR, stress tests, DID, parallel trends, staggered DID, instrumental variables, relevance, exogeneity, 2SLS, weak instruments, LATE, regression discontinuity, McCrary test, synthetic control, panel fixed and random effects, Hausman test, two-way clustering, dynamic panel GMM, Arellano–Bond, Fama–MacBeth, GRS test, linear factor models, Hansen J test, VAR, impulse response, variance decomposition, Granger causality, Johansen test, VECM, minimum-variance hedge ratio, Diebold–Mariano test, machine learning, Lasso, Ridge, Elastic Net, PCA, random forest, gradient boosting, neural networks, classification, precision, recall, AUC, text analysis, causal forests, double machine learning, backtest overfitting, p-hacking, replicability; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: simple, log and annualised returns; OLS slope and prediction; AR(1) unconditional mean, half-life and forecast; GARCH(1,1) persistence, unconditional variance, next-period variance and volatility; event-study abnormal return and CAR; Fama–MacBeth beta and size risk premia; minimum-variance hedge ratio and futures position; classifier precision, recall, accuracy and F1."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

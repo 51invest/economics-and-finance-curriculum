@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-608",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "eb8a17f8adb8cf1929e43764e5d11f216e3df8736459267e0c13ed1f9e02a2e2",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral financial economics: stochastic discount factor, no-arbitrage, fundamental pricing equation, Hansen–Jagannathan bound, equity premium puzzle, consumption CAPM, habit formation, long-run risk, Epstein–Zin, rare disasters, intermediary asset pricing, factor models, CAPM, Fama–French three and five factors, Carhart momentum, anomalies, factor zoo, data snooping, p-hacking, multiple testing, Bonferroni, Holm, Benjamini–Hochberg FDR, Harvey–Liu–Zhu t>3.0, out-of-sample, real returns, transaction costs, turnover, capacity, short-sale constraints, factor crowding, machine-learning factors, order book, bid–ask spread, effective spread, Roll model, Glosten–Milgrom, Ho–Stoll, Kyle lambda, Amihud illiquidity, price impact, high-frequency trading, algorithmic trading, VWAP, TWAP, POV, co-location, order-flow toxicity, VPIN, flash crash, Reg NMS, MiFID II, circuit breakers, IEX speed bump, dark pools, spoofing, clock synchronisation, microstructure noise, realised volatility, bond pricing, yield to maturity, spot and forward rates, expectations hypothesis, liquidity preference, preferred habitat, term premium, Fisher equation, duration, modified duration, convexity, immunisation, TIPS, credit spread, affine term-structure models, Vasicek, CIR, Nelson–Siegel, Svensson, macro-finance, Ang–Piazzesi, Taylor rule, QE, forward guidance, zero lower bound, balance-sheet policy, ACM, Kim–Wright, Modigliani–Miller, trade-off theory, pecking order, debt overhang, debt maturity, free cash flow, agency costs, financing constraints, investment q-theory, Tobin q, investment–cash-flow sensitivity, corporate governance, boards, tunneling, executive pay, CEO overconfidence, M&A, synergy, payment method, dividend policy, share repurchase, LLSV, ESG, prospect theory, loss aversion, probability weighting, mental accounting, overconfidence, representativeness, anchoring, framing, endowment effect, bounded rationality, efficient-market hypothesis, limits to arbitrage, noise-trader risk, investor sentiment, disposition effect, momentum, overreaction, bubbles, herding, Minsky moment, nudges, defaults, financial literacy, investor protection, GARCH, EGARCH, stochastic volatility, realised volatility, HAR, bipower variation, VaR, expected shortfall, backtesting, stress testing, extreme-value theory, copula, CoVaR, MES, SRISK, predictive regression, Diebold–Mariano, LASSO, random forests, gradient boosting, neural networks, large language models, SHAP, model-risk governance, SR 11-7, double machine learning, causal forests, Journal of Finance, JFE, RFS, JFQA, CRSP, Compustat, TAQ, TRACE, OptionMetrics, survivorship bias, look-ahead bias, data licensing, climate finance, fintech, CBDC, shadow banking, private equity, venture capital; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: CAPM expected return and alpha; false positives, Bonferroni threshold and net return; Amihud illiquidity and impact cost; bond price, yield to maturity and two-year yield; WACC and tax shield; prospect-theory value and loss aversion; VaR and GARCH persistence; Sharpe ratio and leverage."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "FIN-301",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "48a32c58d3f28eeb2f1e933bca622adaed4b7fdfb67248cbf07d60ec90efd4af",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against monetary economics and central banking: money functions, M0/M1/M2, bank deposit creation, fractional reserves, money multiplier, Fisher equation, quantity theory, Baumol–Tobin money demand, payment systems, CBDC, bond pricing, yield to maturity, duration and convexity, term structure, expectations hypothesis, term premium, Fisher equation, monetary transmission channels, credit frictions, policy rate, operating frameworks, corridor and floor systems, central-bank objectives, inflation targeting, dual mandate, Taylor rule, Taylor principle, time inconsistency, inflation bias, central-bank independence, credibility, communication, forward guidance, fiscal dominance, bank balance sheets, leverage, credit creation, Diamond–Dybvig runs, deposit insurance, lender of last resort, Bagehot principle, capital adequacy, liquidity coverage ratio, Basel III, shadow banking, credit rationing, financial accelerator, open-market operations, interest on reserves, ON RRP, quantitative easing, portfolio-balance and signalling channels, balance-sheet normalisation and runoff, inflation measurement, CPI, inflation costs, expectations, Phillips curve, NAIRU, sacrifice ratio, deflation, debt deflation, liquidity trap, stagflation, systemic risk, Minsky hypothesis, macroprudential policy, countercyclical capital buffer, LTV/DTI, stress tests, crisis resolution, climate risk, negative rates, yield-curve control, stablecoins, monetary-policy framework reform; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: money multiplier and money supply with cash leakage; two-year bond price, current yield and yield-change price; Taylor-rule policy rate and real rate; deposit creation and LCR; QE reserve and money-supply expansion; sacrifice-ratio output loss; countercyclical capital buffer requirement; Fisher ex ante and ex post real rates."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

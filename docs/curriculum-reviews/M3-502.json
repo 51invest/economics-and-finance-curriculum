@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "M3-502",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "6e0908e99f7718e37ce01097fac8d64552925c0194b9321b4cab643c2fbee33d",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against industrial organisation and information economics: market structure, concentration, CR4, HHI, Lerner index, SSNIP, market definition, entry barriers, sunk costs, SCP, Chicago school, contestable markets, price discrimination, first-degree, second-degree, third-degree, bundling, two-part tariff, versioning, nonlinear pricing, Cournot, Bertrand, Stackelberg, collusion, repeated games, trigger strategy, discount factor, entry deterrence, limit pricing, predatory pricing, recoupment, vertical restraints, exclusive dealing, resale price maintenance, two-sided platforms, cross-side network effects, price structure, critical mass, multihoming, self-preferencing, adverse selection, lemons, signalling, warranty, screening, reputation, moral hazard, incomplete contracts, hold-up, relationship-specific investment, property rights, double marginalisation, franchising, antitrust, merger review, unilateral effects, coordinated effects, natural monopoly, regulation, price cap, access regulation, Digital Markets Act, algorithmic collusion, killer acquisitions; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: HHI and merger-induced change in HHI; third-degree price discrimination with elasticities; symmetric Cournot duopoly output, price and profit; Stackelberg leader–follower equilibrium; platform network participation and revenue; education signalling separating range; hold-up and relationship-specific investment incentives; merger HHI and unilateral-effects screen."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

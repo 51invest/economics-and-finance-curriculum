@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-609",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "cd3fd039379123ca8ccb45152967981fb31629f655beb8c18deb821f6037dae6",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral money, banking and stability: functions of money, M0, M1, M2, quantity theory, Fisher equation, Cambridge equation, Keynesian liquidity preference, liquidity trap, Baumol–Tobin, Friedman permanent income, base money, money multiplier, reserve requirements, excess reserves, cash leakage, central-bank balance sheet, open-market operations, re-lending, rediscounting, interest-rate corridor, QE, endogenous money, loans create deposits, shadow banking, bank balance sheet, maturity transformation, liquidity creation, relationship banking, credit rationing, Diamond–Dybvig, bank runs, multiple equilibria, deposit insurance, lender of last resort, Bagehot, moral hazard, adverse selection, CAMELS, Basel I, II, III, CET1, Tier 1, total capital, risk-weighted assets, leverage ratio, capital conservation buffer, CCyB, G-SIB, D-SIB, TLAC, LCR, NSFR, stress testing, macroprudential policy, LTV, DTI, DSTI, monetary-policy goals, instruments, transmission channels, bank-lending channel, balance-sheet channel, asset-price channel, exchange-rate channel, expectations channel, Taylor rule, inflation targeting, AIT, FAIT, zero lower bound, QE, forward guidance, yield-curve control, negative rates, tiered reserves, helicopter money, fiscal monetisation, trilemma, global financial cycle, China monetary policy, LPR, MLF, SLF, PSL, dual pillar, money market funds, repos, haircuts, securitisation, ABCP, SIV, ABS, MBS, CDO, liquidity spiral, Brunnermeier–Pedersen, margin spiral, asset-management rules, breaking implicit guarantees, systemic risk, CoVaR, MES, SRISK, DebtRank, early-warning indicators, credit/GDP gap, financial accelerator, securitisation, financial crisis, first-generation currency-crisis model, Krugman, second-generation, Obstfeld, third-generation, twin crises, triple crises, sovereign debt, debt sustainability, sudden stop, capital flight, contagion, early-warning systems, IMF, conditionality, SDR, Chiang Mai Initiative, ESM, Dodd–Frank, Volcker Rule, CBDC, e-CNY, stablecoin, crypto asset, Bitcoin, Ethereum, DeFi, NFT, mBridge, MiCA, fintech, digital bank, open banking, big-data credit scoring, P2P, RegTech, stablecoin run, depegging, smart contract, model risk, algorithmic homogeneity, AML, financial inclusion; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: money multiplier and M2; leverage, ROE and bank-run liquidation; CET1 ratio, capital gap and LCR; Taylor rule; MMF liquidity coverage and fire-sale loss; LTV, down payment and post-drop LTV; NPL ratio, provisions and CAR; stablecoin liquidity coverage and gap."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "M3-507",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "c793aacebc34cce1b76e11707f78d057024c307b73b2a9bf6a263ee17ec68a8f",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against advanced financial economics: stochastic discount factor, SDF, no-arbitrage, fundamental theorem of asset pricing, state prices, risk-neutral measure, Euler equation, CRRA, expected utility, risk aversion, EIS, equity premium, risk-free rate, volatility puzzle, Hansen–Jagannathan bound, long-run risk, habit formation, recursive utility, Epstein–Zin, disaster risk, complete markets, risk sharing, mean–variance, efficient frontier, tangency portfolio, Sharpe ratio, capital allocation line, CAPM, beta, alpha, security market line, Roll critique, Fama–MacBeth, GRS, multifactor, APT, Fama–French, Carhart, momentum, value, size, profitability, investment, anomalies, CCAPM, consumption CAPM, dynamic programming, Bellman equation, Lucas tree, price–dividend ratio, transversality condition, bubbles, binomial tree, put–call parity, Black–Scholes, risk-neutral pricing, implied volatility, volatility smile, Greeks, collateral constraints, Kiyotaki–Moore, financial accelerator, leverage, fire sales, haircut, margin spiral, loss spiral, heterogeneous beliefs, short-sale constraints, leverage cycle, limits to arbitrage, noise trader risk, liquidity spiral, funding liquidity, market liquidity, systemic risk, prospect theory, loss aversion, overconfidence, disposition effect, PEAD, momentum crash, sentiment, efficient market hypothesis, macro-finance, financial cycle, macroprudential, CCyB, LTV, shadow banking, climate finance, physical risk, transition risk, stranded assets, carbon pricing, CBAM, ESG, household finance, financial literacy, fintech, algorithmic discrimination, CBDC, robo-adviser, AI governance; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: two-state SDF pricing and covariance; CRRA Euler equation; CAPM alpha and Sharpe ratio; mean–variance tangency weights; consumption CAPM equity premium; Lucas-tree price–dividend ratio; binomial option pricing and put–call parity; leverage, haircut and fire-sale asset sales; prospect-theory value function; momentum and reversal spread; climate transition NPV and value loss."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

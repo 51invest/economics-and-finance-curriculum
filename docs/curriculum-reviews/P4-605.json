@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-605",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "bf1bb44702d72bc7edbd812d27c0fa24ce000b092c93e2da2a69f68d7e504281",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral econometrics I: potential outcomes, ATE, ATT, LATE, selection bias, randomisation, RCT, ignorability, CIA, overlap, SUTVA, IV, relevance, exclusion restriction, monotonicity, Wald estimator, 2SLS, weak instruments, overidentification, Sargan, Hansen J, Anderson–Rubin, LIML, natural experiments, Angrist–Krueger, Vietnam draft lottery, Card–Krueger, Bartik, shift-share, OLS, matching, propensity score, IPW, AIPW, double robustness, common support, Oster bounds, RDD, sharp and fuzzy RDD, McCrary test, bandwidth, IK, CCT, local linear regression, DID, parallel trends, event study, TWFE, Goodman-Bacon decomposition, staggered DID, Callaway–Sant’Anna, Sun–Abraham, synthetic control, RMSPE, kernel density, kernel regression, Nadaraya–Watson, bias–variance, local polynomial, sieve, semiparametric efficiency, partially linear model, Robinson, Neyman orthogonality, DML, cross-fitting, double selection, Lasso, Ridge, elastic net, sparsity, post-Lasso, causal forests, Athey–Wager, honest splitting, CATE, X-learner, R-learner, DR-learner, policy learning, stationarity, unit root, ADF, PP, KPSS, cointegration, Engle–Granger, Johansen, error-correction model, AR, ARIMA, VAR, SVAR, Cholesky, sign restrictions, local projections, Jordà, monetary-policy shocks, fiscal multipliers, structural breaks, Granger causality, multiple testing, FWER, FDR, Bonferroni, Benjamini–Hochberg, p-hacking, HARKing, publication bias, replication crisis, pre-registration, registered reports, open science, external validity; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: ITT and LATE; standardisation and selection bias; Wald and weak-IV estimate; DID; kernel density with bandwidth; Lasso and Ridge shrinkage; AR(1) half-life and long-run multiplier; multiple testing FWER and Bonferroni."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

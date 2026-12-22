@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-601",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "146eee3954d1b230fbefd367a90b03f98ab88772062bd23af8cdf450d086d73f",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral microeconomics I: mechanism design, revelation principle, direct mechanisms, incentive compatibility, individual rationality, VCG, externality payments, Gibbard–Satterthwaite, Arrow, Myerson–Satterthwaite, Myerson optimal auction, virtual values, adverse selection, lemons market, signalling, Spence, screening, Rothschild–Stiglitz, insurance death spiral, credit rationing, Stiglitz–Weiss, moral hazard, principal–agent, first-order approach, risk-sharing, limited liability, information rents, multitasking, Holmström–Milgrom, team production, Alchian–Demsetz, efficiency wages, Shapiro–Stiglitz, complete and incomplete contracts, residual control rights, property-rights theory, Grossman–Hart–Moore, hold-up, asset specificity, relational contracts, transaction costs, Williamson, PPPs, auction theory, English, Dutch, first-price, second-price, revenue equivalence, risk aversion, common values, winner’s curse, affiliated values, Myerson–Weber, combinatorial auctions, GSP, matching, Gale–Shapley, deferred acceptance, stable matching, TTC, school choice, Boston mechanism, NRMP, kidney exchange, rural hospitals theorem, Bayesian persuasion, Kamenica–Gentzkow, Bayes plausibility, concavification, information design, ratings, stress tests, media bias, platform recommendations, VCG combinatorial auctions, NP-hard, approximation, thresholds, core, SAA, robust mechanisms, price of anarchy, Wilson’s lesson, auto-bidding, algorithmic collusion, differential privacy, data markets, blockchain, MEV; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: single-item VCG price and efficiency loss; lemons expected and equilibrium price; principal–agent bonus, expected profit and agency cost; hold-up shares and investment threshold; revenue-equivalence expected revenue; Gale–Shapley DA outcome; Bayesian persuasion recommendation probability; combinatorial VCG allocation and externality payment."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

@@ -1,0 +1,250 @@
+{
+  "schema": "data-labs-register/v1",
+  "generatedAt": "2026-12-20",
+  "stats": {
+    "labs": 24,
+    "chartsUsed": 12
+  },
+  "labs": [
+    {
+      "id": "LAB-01",
+      "chartId": "CHART-001",
+      "titleZh": "美国期限结构：数据核对与描述统计",
+      "titleEn": "CHART-001: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "markdown": "docs/data-verification/labs/LAB-01.md"
+    },
+    {
+      "id": "LAB-02",
+      "chartId": "CHART-001",
+      "titleZh": "美国期限结构：可视化复算与稳健性检查",
+      "titleEn": "CHART-001: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/treasury-yield-curve.json",
+      "markdown": "docs/data-verification/labs/LAB-02.md"
+    },
+    {
+      "id": "LAB-03",
+      "chartId": "CHART-002",
+      "titleZh": "美国通胀与政策利率：数据核对与描述统计",
+      "titleEn": "CHART-002: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-03.md"
+    },
+    {
+      "id": "LAB-04",
+      "chartId": "CHART-002",
+      "titleZh": "美国通胀与政策利率：可视化复算与稳健性检查",
+      "titleEn": "CHART-002: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/us-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-04.md"
+    },
+    {
+      "id": "LAB-05",
+      "chartId": "CHART-003",
+      "titleZh": "失业与通胀：数据核对与描述统计",
+      "titleEn": "CHART-003: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+      "markdown": "docs/data-verification/labs/LAB-05.md"
+    },
+    {
+      "id": "LAB-06",
+      "chartId": "CHART-003",
+      "titleZh": "失业与通胀：可视化复算与稳健性检查",
+      "titleEn": "CHART-003: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/unemployment-inflation.json",
+      "markdown": "docs/data-verification/labs/LAB-06.md"
+    },
+    {
+      "id": "LAB-07",
+      "chartId": "CHART-004",
+      "titleZh": "工业生产与铜：数据核对与描述统计",
+      "titleEn": "CHART-004: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+      "markdown": "docs/data-verification/labs/LAB-07.md"
+    },
+    {
+      "id": "LAB-08",
+      "chartId": "CHART-004",
+      "titleZh": "工业生产与铜：可视化复算与稳健性检查",
+      "titleEn": "CHART-004: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/ip_copper.json",
+      "markdown": "docs/data-verification/labs/LAB-08.md"
+    },
+    {
+      "id": "LAB-09",
+      "chartId": "CHART-005",
+      "titleZh": "黄金与实际利率：数据核对与描述统计",
+      "titleEn": "CHART-005: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "markdown": "docs/data-verification/labs/LAB-09.md"
+    },
+    {
+      "id": "LAB-10",
+      "chartId": "CHART-005",
+      "titleZh": "黄金与实际利率：可视化复算与稳健性检查",
+      "titleEn": "CHART-005: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/gold-real-yield.json",
+      "markdown": "docs/data-verification/labs/LAB-10.md"
+    },
+    {
+      "id": "LAB-11",
+      "chartId": "CHART-006",
+      "titleZh": "原油与库存：数据核对与描述统计",
+      "titleEn": "CHART-006: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+      "markdown": "docs/data-verification/labs/LAB-11.md"
+    },
+    {
+      "id": "LAB-12",
+      "chartId": "CHART-006",
+      "titleZh": "原油与库存：可视化复算与稳健性检查",
+      "titleEn": "CHART-006: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/crude-wti-stocks.json",
+      "markdown": "docs/data-verification/labs/LAB-12.md"
+    },
+    {
+      "id": "LAB-13",
+      "chartId": "CHART-007",
+      "titleZh": "汇率与美欧利率差：数据核对与描述统计",
+      "titleEn": "CHART-007: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "markdown": "docs/data-verification/labs/LAB-13.md"
+    },
+    {
+      "id": "LAB-14",
+      "chartId": "CHART-007",
+      "titleZh": "汇率与美欧利率差：可视化复算与稳健性检查",
+      "titleEn": "CHART-007: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/eurusd-rate-differential.json",
+      "markdown": "docs/data-verification/labs/LAB-14.md"
+    },
+    {
+      "id": "LAB-15",
+      "chartId": "CHART-008",
+      "titleZh": "白银与工业活动：数据核对与描述统计",
+      "titleEn": "CHART-008: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/ip_silver.json",
+      "markdown": "docs/data-verification/labs/LAB-15.md"
+    },
+    {
+      "id": "LAB-16",
+      "chartId": "CHART-008",
+      "titleZh": "白银与工业活动：可视化复算与稳健性检查",
+      "titleEn": "CHART-008: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/ip_silver.json",
+      "markdown": "docs/data-verification/labs/LAB-16.md"
+    },
+    {
+      "id": "LAB-17",
+      "chartId": "CHART-009",
+      "titleZh": "黄金白银相对变化：数据核对与描述统计",
+      "titleEn": "CHART-009: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
+      "markdown": "docs/data-verification/labs/LAB-17.md"
+    },
+    {
+      "id": "LAB-18",
+      "chartId": "CHART-009",
+      "titleZh": "黄金白银相对变化：可视化复算与稳健性检查",
+      "titleEn": "CHART-009: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/gold-silver.json",
+      "markdown": "docs/data-verification/labs/LAB-18.md"
+    },
+    {
+      "id": "LAB-19",
+      "chartId": "CHART-010",
+      "titleZh": "主要经济体通胀比较：数据核对与描述统计",
+      "titleEn": "CHART-010: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+      "markdown": "docs/data-verification/labs/LAB-19.md"
+    },
+    {
+      "id": "LAB-20",
+      "chartId": "CHART-010",
+      "titleZh": "主要经济体通胀比较：可视化复算与稳健性检查",
+      "titleEn": "CHART-010: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/major-economies-cpi.json",
+      "markdown": "docs/data-verification/labs/LAB-20.md"
+    },
+    {
+      "id": "LAB-21",
+      "chartId": "CHART-011",
+      "titleZh": "欧元区通胀与利率：数据核对与描述统计",
+      "titleEn": "CHART-011: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-21.md"
+    },
+    {
+      "id": "LAB-22",
+      "chartId": "CHART-011",
+      "titleZh": "欧元区通胀与利率：可视化复算与稳健性检查",
+      "titleEn": "CHART-011: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-11-04/euro-area-inflation-policy-rate.json",
+      "markdown": "docs/data-verification/labs/LAB-22.md"
+    },
+    {
+      "id": "LAB-23",
+      "chartId": "CHART-012",
+      "titleZh": "玉米与能源价格：数据核对与描述统计",
+      "titleEn": "CHART-012: Data audit and descriptive statistics",
+      "focusZh": "数据核对与描述统计",
+      "focusEn": "Data audit and descriptive statistics",
+      "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
+      "markdown": "docs/data-verification/labs/LAB-23.md"
+    },
+    {
+      "id": "LAB-24",
+      "chartId": "CHART-012",
+      "titleZh": "玉米与能源价格：可视化复算与稳健性检查",
+      "titleEn": "CHART-012: Visual replication and robustness checks",
+      "focusZh": "可视化复算与稳健性检查",
+      "focusEn": "Visual replication and robustness checks",
+      "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
+      "markdown": "docs/data-verification/labs/LAB-24.md"
+    }
+  ]
+}

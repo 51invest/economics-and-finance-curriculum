@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "M3-513",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "d74dfdc97907c6fbac32c5a61be25a1c4704101a0c069744ba5bba7a0b79092c",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against digital economy: zero marginal cost, network effects, Metcalfe’s law, scale and scope economies, two-sided platforms, non-neutral price structure, take rates, critical mass, multihoming, switching costs, platform competition and envelopment, self-preferencing, market definition, SSNIP, critical loss, HHI, DMA gatekeepers and ex-ante obligations, interoperability, data portability, China’s platform antitrust guidelines, choose-one-of-two, big-data price discrimination, algorithmic collusion, killer acquisitions, data as a factor, non-rivalry, privacy paradox, data ownership, GDPR, PIPL, cross-border data flows, data localisation, CBPR, algorithmic pricing, recommendation algorithms, filter bubbles, algorithmic fairness and audits, credit scoring, content moderation, safe harbour, DSA, AI Act, risk tiers, GPAI, generative-AI measures, digital trade, e-commerce, digital services taxes, OECD Pillars One and Two, CPTPP, DEPA, RCEP, WTO moratorium, task model, skill-biased technological change, job polarisation, AI augmentation versus automation, labour share, algorithmic management, gig economy, digital divide, digital inclusion, Web3, blockchain, crypto assets, stablecoins, DeFi, CBDCs, MiCA, mobile money, M-Pesa, Aadhaar, e-CNY, mBridge; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: Metcalfe network value and critical mass; two-sided take-rate revenue; critical-mass break-even users; take-rate changes and volume; data value and privacy cost; SSNIP and critical-loss test; merger HHI delta; digital-services-tax base and tax; digital-divide gaps and relative gaps; task automation savings and augmentation gains; platform compliance fixed costs; AI investment productivity returns; stablecoin reserve ratios."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "M3-506",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "cced29d447b01dd1f784ddaa8ea33450613ccdb3259526464743dda44ed91b4b",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against time series econometrics III: stationarity, weak stationarity, autocovariance, autocorrelation, ACF, PACF, Wold decomposition, impulse response, AR, MA, ARMA, ARIMA, lag operator, invertibility, trend stationarity, difference stationarity, unit root, random walk, DF, ADF, PP, KPSS, spurious regression, structural break, Perron, Zivot–Andrews, Bai–Perron, seasonal unit root, HEGY, panel unit root, VAR, stability, lag selection, impulse response, variance decomposition, Cholesky, Granger causality, structural VAR, SVAR, A/B model, long-run restrictions, Blanchard–Quah, sign restrictions, external instruments, proxy SVAR, narrative, heteroskedasticity, cointegration, Engle–Granger, Johansen, trace test, maximum eigenvalue, error-correction model, ECM, adjustment speed, weak exogeneity, common trends, ARCH, GARCH, EGARCH, GJR-GARCH, IGARCH, EWMA, RiskMetrics, stochastic volatility, realised volatility, HAR-RV, volatility clustering, leverage effect, VaR, expected shortfall, backtesting, Kupiec, Christoffersen, forecast combination, forecast evaluation, RMSE, MAE, MAPE, MASE, Diebold–Mariano, Mincer–Zarnowitz, interval coverage, CRPS, real-time data, nowcasting, high-frequency data, microstructure noise, bipower variation, jump variation, realised kernel, order-flow imbalance, machine learning, LSTM, Transformer, data snooping, purged cross-validation; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: AR(1) mean, variance and autocorrelation; DF unit-root statistic; bivariate VAR impulse responses; error-correction adjustment; SVAR A-model impact effects; GARCH volatility forecast and unconditional variance; forecast MAE, RMSE and MAPE; realised variance, signed jump decomposition and annualised volatility."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

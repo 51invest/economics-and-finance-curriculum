@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "M3-501",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "72d5ac41a55b469fe67aeead9a85b2a0462d6cf680541d38fa062d9bcf0e31bd",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against graduate microeconomics II: exchange economy, Edgeworth box, contract curve, Pareto efficiency, Walrasian equilibrium, Walras law, existence, uniqueness, stability, tatonnement, first and second welfare theorems, second best, production general equilibrium, Euler theorem, PPF, MRT, MRS, Rybczynski, Stolper–Samuelson, expected utility, risk aversion, certainty equivalent, risk premium, insurance, state-contingent commodities, Arrow–Debreu securities, complete markets, adverse selection, lemons market, signalling, screening, separating equilibrium, moral hazard, principal–agent, incentive compatibility, participation constraint, sharecropping, multitasking, incomplete contracts, hold-up, property rights, social choice, Condorcet paradox, Arrow impossibility theorem, social welfare functions, utilitarianism, Rawlsian, Nash, Gini coefficient, Lorenz curve, poverty headcount, poverty gap, Atkinson index, fairness, envy-free, capability approach, mechanism design, revelation principle, VCG, Groves–Clarke, budget balance, auctions, Vickrey, revenue equivalence, winner curse, matching, Gale–Shapley, stable matching, market design; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: exchange-economy competitive equilibrium and Pareto efficiency; monopoly versus competitive welfare and deadweight loss; Cobb–Douglas production, marginal products, Euler theorem and labour share; certainty equivalent and risk premium under expected utility; lemons-market adverse selection; linear principal–agent contract effort and participation rent; Gini coefficient from mean-difference formula; second-price Vickrey auction outcome."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

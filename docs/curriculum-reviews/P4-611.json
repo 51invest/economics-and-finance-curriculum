@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-611",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "cd21b94706ab3656b6aad5b755e03a0ebc62dd7a51d6425deddbfc161dfad9ff",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral economic history and history of thought: pre-industrial economy, Malthusian trap, preventive and positive checks, European marriage pattern, commercial revolution, price revolution, silver flows, mercantilism, colonial expansion, Columbian Exchange, slave trade, Atlantic trade, Great Divergence, Pomeranz, California school, Maddison, Clark, Allen, Broadberry, Elvin, high-level equilibrium trap, Little Divergence, fiscal state, fiscal–military state, Glorious Revolution, North–Weingast, financial revolution, Bank of England, government debt, South Sea Bubble, Industrial Revolution, spinning jenny, water frame, mule, power loom, steam engine, Newcomen, Watt, coal, iron and steel, railways, factory system, Engels pause, standard-of-living debate, Second Industrial Revolution, Third Industrial Revolution, Great Depression, 1929 crash, gold standard, Eichengreen, debt deflation, Fisher, financial accelerator, Bernanke, Friedman–Schwartz, Smoot–Hawley, New Deal, Glass–Steagall, FDIC, SEC, Keynesian revolution, General Theory, effective demand, multiplier, liquidity preference, animal spirits, wage rigidity, involuntary unemployment, paradox of thrift, IS–LM, Hicks, Hansen, neoclassical synthesis, Samuelson, Solow, Bretton Woods, Triffin dilemma, IMF, World Bank, GATT, Marshall Plan, welfare state, Esping-Andersen, golden age, stagflation, oil shocks, Phillips curve, natural rate of unemployment, monetarism, Friedman, rational expectations, Lucas, Sargent, Wallace, Lucas critique, time inconsistency, new classical macroeconomics, real business cycles, Kydland–Prescott, new Keynesian economics, menu costs, sticky prices, new consensus, inflation targeting, Volcker disinflation, Reaganomics, Thatcherism, privatisation, deregulation, Washington Consensus, shock therapy, gradualism, globalisation, global value chains, 1997 Asian crisis, 2008 financial crisis, QE, macroprudential policy, post-2008, mercantilism, physiocracy, Quesnay, Turgot, Tableau Économique, laissez-faire, Adam Smith, Wealth of Nations, division of labour, invisible hand, David Ricardo, comparative advantage, Ricardian equivalence, Malthus, Say’s law, John Stuart Mill, utilitarianism, Bentham, Marx, historical materialism, surplus value, labour theory of value, capital accumulation, organic composition of capital, falling rate of profit, alienation, Capital, Engels, transformation problem, Sraffa, marginal revolution, Jevons, Menger, Walras, marginal utility, general equilibrium, tâtonnement, Marshall, Principles of Economics, partial equilibrium, Pareto, Edgeworth box, Pigou, Pigouvian tax, Fisher, Schumpeter, creative destruction, Hayek, spontaneous order, socialist calculation debate, Mises, Lange, Rostow, Prebisch, ECLA, Singer–Prebisch, import substitution, effective rate of protection, dependency theory, Frank, Cardoso, Wallerstein, Williamson, Washington Consensus, East Asian miracle, developmental state, Johnson, Amsden, Wade, Rodrik, growth diagnostics, Justin Yifu Lin, new structural economics, industrial policy, Mazzucato, Sen, capability approach, Nussbaum, HDI, Sachs, Easterly, Banerjee, Duflo, J-PAL, IPA, RCT, pre-registration, external validity, Acemoglu, Robinson, inclusive institutions, Riksbank, Banque de France, Federal Reserve, Bagehot, Lombard Street, lender of last resort, Thornton, price–specie-flow mechanism, Hume, classical gold standard, gold-exchange standard, Nixon shock, Smithsonian Agreement, Jamaica system, European Monetary System, euro, sterling crisis 1992, Asian crisis 1997, currency board, hyperinflation, trilemma, Krugman, inflation targeting, New Zealand 1989, Reinhart–Rogoff, Kindleberger, Minsky, financial-instability hypothesis, free banking, White, Selgin, financial repression, McKinnon, Shaw, CBDC, e-CNY, stablecoin, crypto asset, DeFi, mBridge, BIS, FSB, two globalisation waves, O’Rourke–Williamson, containerisation, new trade theory, Melitz, trade openness, tariff, deadweight loss, convergence, club convergence, cliometrics, historical national accounts, Maddison Project, Penn World Table, historical natural experiments, instrumental variables, persistence, HGIS, counterfactual, industrial revolution living standards, technological revolutions, electrification, ICT, AI, energy transition, general-purpose technology, S-curve, learning curve; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: Malthusian population–output growth; growth accounting for the Industrial Revolution; Great Depression output, real GDP and real interest rate; Phillips curve, sacrifice ratio and misery index; effective rate of protection; comparative advantage and opportunity costs; gold-standard mint parity and sterling depreciation; trade openness and average tariff."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

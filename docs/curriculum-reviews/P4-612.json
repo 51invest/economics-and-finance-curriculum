@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-612",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "a62fa80e4d89468d63d0137e2f6691fd4bc70286f3886867c0ee7a7bed874406",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral dissertation and independent research: topic selection, research question, importance, novelty, testability, feasibility, literature review, PRISMA, inclusion and exclusion criteria, gap matrix, contribution statement, theoretical contribution, empirical contribution, methodological contribution, data contribution, policy contribution, measurement contribution, marginal contribution, research agenda, paper portfolio, dissertation proposal, pre-registration, advisor, committee, risk, fallback plan, theoretical framework, formal model, mechanism, variable, hypothesis, null hypothesis, alternative hypothesis, comparative statics, elasticity, comparative advantage, opportunity cost, game theory, Nash equilibrium, subgame perfection, asymmetric information, signalling, moral hazard, adverse selection, principal–agent, contract theory, transaction costs, property rights, mechanism design, incentive compatibility, competing hypotheses, omitted variables, reverse causality, selection bias, mechanism test, mediation, moderation, heterogeneity, boundary condition, falsifiability, external validity, parsimony, structural model, reduced form, calibration, numerical simulation, policy simulation, causal identification, counterfactual, potential outcomes, Rubin, ATE, ATT, ATU, LATE, ITT, selection bias, endogeneity, ignorability, randomisation, RCT, cluster randomisation, stratification, compliance, attrition, blinding, IV, relevance, exclusion, independence, monotonicity, weak instrument, 2SLS, overidentification, natural experiment, RDD, sharp RDD, fuzzy RDD, continuity, bandwidth, McCrary test, covariate balance, DID, parallel trends, event study, staggered DID, Callaway–Sant’Anna, Sun–Abraham, synthetic control, placebo test, panel fixed effects, matching, PSM, CEM, entropy balancing, structural model, double machine learning, causal forest, robustness, Oster bounds, Rambachan–Roth, Lee bounds, p-hacking, researcher degrees of freedom, data source, statistical data, administrative data, commercial data, CRSP, Compustat, Bloomberg, Wind, CSMAR, survey data, WVS, CFPS, CHARLS, CHFS, text data, remote sensing, night lights, alternative data, data cleaning, entity resolution, variable construction, winsorising, measurement error, attenuation bias, reliability, validity, sample selection, survivorship bias, non-response bias, attrition, missing data, MCAR, MAR, MNAR, imputation, multiple imputation, Heckman, IPW, bounds analysis, pre-analysis plan, power analysis, MDE, design effect, multiple testing, Bonferroni, Holm, FDR, BH, Romano–Wolf, HARKing, data ethics, informed consent, privacy, de-identification, k-anonymity, differential privacy, GDPR, PIPL, data licensing, DUA, open data, data citation, FAIR, IMRaD, abstract, introduction, JEL codes, contribution statement, literature review, empirical strategy, robustness, mechanism, heterogeneity, conclusion, references, tables and figures, writing style, revision, LaTeX, Overleaf, Zotero, EndNote, journal choice, cover letter, peer review, response letter, rebuttal, rejection, resubmission, publication ethics, multiple submission, duplicate publication, salami slicing, authorship, ORCID, SSRN, RePEc, Google Scholar, Google Scholar, seminar, workshop, conference, reading group, brown bag, job talk, flyout, discussant, working paper, preprint, AEA, NBER, Econometric Society, CES, advisor, committee, coauthor, collaboration agreement, academic network, research visit, visiting scholar, research assistant, time management, time block, deep work, work–life balance, procrastination, writing group, research identity, interdisciplinarity, postdoc, tenure-track, tenure, non-academic career, central bank, IMF, World Bank, OECD, BIS, think tank, consulting, tech firm, academic entrepreneurship, grant application, NSFC, NSSFC, ERC, NSF, research impact, h-index, policy translation, academic service, academic integrity, plagiarism, fabrication, falsification, selective reporting, HARKing, duplicate publication, salami slicing, multiple submission, self-plagiarism, Turnitin, iThenticate, ICMJE, CRediT, corresponding author, honorary authorship, conflicts of interest, retraction, erratum, COPE, ORI, IRB, ethics committee, vulnerability, anonymisation, pseudonymisation, synthetic data, CCPA, data security, data-availability statement, AI use, LLM, disclosure, hallucination, fake citation, confidentiality, copyright, algorithmic bias, reproducibility, model version, prompt, AI detection, Nature, Science, APA, Elsevier, Springer, Cambridge, AEA, AI ethics, AI governance, AI audit, dissertation defence, public defence, paper portfolio, job-market paper, CV, research statement, teaching statement, diversity statement, recommendation letter, interview, chalk talk, campus visit, tenure clock, teaching, research, service, work–life balance, mental health, diversity, equity and inclusion, science communication, podcast, LinkedIn, personal website, research assessment, open science, replication package, career transition, lifelong learning, AI and careers; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: PRISMA literature screening and inclusion rate; demand elasticity and price change; DID, ITT and LATE; sample size for a proportion, finite-population correction and missing observations; paper word-budget shares; weekly research-time allocation and change; similarity rate, quotation-excluded similarity and unmatched similarity; job-market interview, flyout and offer rates."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}

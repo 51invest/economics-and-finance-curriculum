@@ -1,0 +1,56 @@
+{
+  "schema": "curriculum-review/v1",
+  "courseId": "P4-606",
+  "reviewedAt": "2026-12-20",
+  "reviewMode": "ai-only",
+  "reviewer": "51invest AI Editorial Desk (AI)",
+  "humanReviewer": null,
+  "humanSignoff": "pending",
+  "review": {
+    "facts": "pending",
+    "subject": "pending",
+    "english": "pending",
+    "page": "pending"
+  },
+  "evidenceDigest": "207dff9661f866934514060023944e5e82f585531b1cb768ab1ee72876bf3cc2",
+  "passes": [
+    {
+      "id": "P1",
+      "name": "结构与完整体检",
+      "method": "script+AI",
+      "evidence": "8/8 sessions exist in zh and en; each session has guide, concepts, model/derivation, example, common mistakes and summary; 16 assessment items (>=2 per session) with bilingual prompts/answers/rubrics/common mistakes."
+    },
+    {
+      "id": "P2",
+      "name": "来源优先与事实核查",
+      "method": "AI-only",
+      "evidence": "Definitions, statements and formula conditions checked against doctoral econometrics II: double machine learning, DML, Neyman orthogonality, orthogonal scores, cross-fitting, sample splitting, own-observation bias, Robinson estimator, partially linear model, interactive model, DML-IV, DML-DID, policy learning, double selection, bias–variance, regularisation, Lasso, Ridge, elastic net, cross-validation, random forests, bagging, boosting, XGBoost, LightGBM, neural networks, deep learning, dropout, double descent, overparameterisation, interpretability, SHAP, LIME, partial dependence, model governance, SR 11-7, AI Act, causal forests, generalized random forests, honest splitting, CATE, GATES, CLAN, meta-learners, T-learner, S-learner, X-learner, R-learner, DR-learner, AIPW, policy trees, panel data, fixed effects, random effects, Hausman test, within estimator, two-way fixed effects, dynamic panel, Nickell bias, Anderson–Hsiao, Arellano–Bond, Blundell–Bond, system GMM, Hansen J, AR(1), AR(2), cluster-robust standard errors, two-way clustering, RDD manipulation, McCrary density test, bunching, multidimensional RD, event studies, staggered DID, Callaway–Sant’Anna, Sun–Abraham, de Chaisemartin–D’Haultfœuille, Borusyak, synthetic control, synthetic DID, matrix completion, interactive fixed effects, text as data, NLP, bag of words, TF-IDF, topic models, LDA, STM, word embeddings, BERT, LLM, named entity recognition, network data, satellite data, night lights, mobile-phone data, nowcasting, measurement error, attenuation bias, reliability, validity, differential privacy, federated learning, GDPR, PIPL, weak instruments, Stock–Yogo, Cragg–Donald, Kleibergen–Paap, Anderson–Rubin, LIML, Fuller, subvector weak instruments, Oster sensitivity, R^2_max, proportional selection, Rosenbaum bounds, Manski bounds, Altonji selection, Rambachan–Roth, specification curves, replication, pre-registration, registered reports, open science, Many Labs, OSF, cost–benefit analysis, cost-effectiveness analysis; examples are self-contained, reproducible teaching constructions, not copied from external texts or presented as official statistics."
+    },
+    {
+      "id": "P3",
+      "name": "推导与算术复算",
+      "method": "script+AI",
+      "evidence": "All numerical answers in assessment-register recomputed and checked for zh/en numeric alignment: DML residual regression; bias–variance MSE; CATE, ATE and policy value; two-way FE and individual FE; synthetic-control weights and gap; measurement-error attenuation; Oster proportional selection; t-statistic and confidence-interval half-width."
+    },
+    {
+      "id": "P4",
+      "name": "题答、评分要点与常见错误",
+      "method": "script+AI",
+      "evidence": "Every one of the 16 items has zh/en prompt, reference answer, rubric with explicit points and a common mistake; answers match prompts and calculated values."
+    },
+    {
+      "id": "P5",
+      "name": "中英双语一致性",
+      "method": "script+AI",
+      "evidence": "zh and en session bodies have matching h2 section structure and display-math counts; every item, title, outcome and review statement has both languages."
+    },
+    {
+      "id": "P6",
+      "name": "图表、图片、许可、无障碍与性能",
+      "method": "script+AI",
+      "evidence": "Course gallery uses 6 verified CC0 photos from docs/photo-register.json; alt text/captions/credit/licence from the ledger; no remote image embeds; pages built with shared Base and pass template/formula-output checks."
+    }
+  ],
+  "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+}
