@@ -1,6 +1,6 @@
 # 51invest · 课程内容源
 
-> 对应 GitHub 仓库：`51invest/economics-and-finance-curriculum`。本地目录与 `site-core` 同级。
+> 对应 GitHub 仓库：`51invest/economics-and-finance-curriculum`。本地目录为工作区 `content/economics-and-finance-curriculum/`（2026-12-28 起；核心/UI 仓在 `core/`）。
 > 许可证：CC BY 4.0（可免费商用，必须署名来源 51Invest 并注明修改）；第三方图片与数据遵循各仓台账登记的原始许可。本仓已公开。
 
 本仓承载课程分站 `curriculum.51invest.com` 的内容源。
@@ -12,7 +12,7 @@
 - 数据实验资料：`docs/data-verification/labs/`
 - 关联部署仓：`51invest/curriculum`
 
-编辑内容后由本地 `site-core` 的 `npm run sync:content` 汇总构建；不要直接编辑构建暂存目录。
+编辑内容后由本地 `core` 的 `npm run sync:content` 汇总构建；不要直接编辑构建暂存目录。
 
 ## 许可证
 
