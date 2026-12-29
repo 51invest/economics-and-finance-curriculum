@@ -5500,7 +5500,8 @@
         "LAB-01",
         "LAB-02",
         "LAB-15",
-        "LAB-16"
+        "LAB-16",
+        "LAB-28"
       ]
     },
     {
@@ -11434,7 +11435,8 @@
       },
       "dataLabs": [
         "LAB-03",
-        "LAB-09"
+        "LAB-09",
+        "LAB-26"
       ]
     },
     {
@@ -12255,7 +12257,8 @@
       },
       "dataLabs": [
         "LAB-01",
-        "LAB-09"
+        "LAB-09",
+        "LAB-25"
       ]
     },
     {
@@ -19043,7 +19046,8 @@
         "LAB-01",
         "LAB-02",
         "LAB-09",
-        "LAB-10"
+        "LAB-10",
+        "LAB-27"
       ],
       "review": {
         "mode": "ai-only",
@@ -22587,7 +22591,7 @@
     "plannedCourses": 0,
     "publishedSessions": 576,
     "fields": 16,
-    "dataLabs": 24,
+    "dataLabs": 28,
     "dataLabCourses": 42,
     "graduateDataLabCourses": 34
   }

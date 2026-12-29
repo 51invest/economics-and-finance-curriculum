@@ -1,6 +1,6 @@
 {
   "schema": "curriculum-lab-map/v1",
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-29",
   "policyZh": "每门硕士/博士课程（L3/L4 全部 26 门）与本科方法/数据课（8 门）至少映射 1 个可复算数据实验；数据实验文档位于 docs/data-verification/labs/，对应 12 幅核验图表 CHART-001—012 与 2026-10-30 快照。",
   "policyEn": "Every graduate course (all 26 at L3/L4) and undergraduate methods/data course (8) maps to at least one reproducible data lab; lab guides live in docs/data-verification/labs/ and correspond to the 12 verified charts CHART-001–012 and the 2026-10-30 snapshots.",
   "scope": {
@@ -11,8 +11,8 @@
     "courses": 42,
     "graduateCourses": 34,
     "undergraduateCourses": 8,
-    "labs": 24,
-    "labsUsed": 24,
+    "labs": 28,
+    "labsUsed": 28,
     "minLabsPerCourse": 1
   },
   "courses": [
@@ -100,7 +100,8 @@
         "LAB-01",
         "LAB-02",
         "LAB-15",
-        "LAB-16"
+        "LAB-16",
+        "LAB-28"
       ]
     },
     {
@@ -158,7 +159,8 @@
       "scope": "graduate",
       "labIds": [
         "LAB-03",
-        "LAB-09"
+        "LAB-09",
+        "LAB-26"
       ]
     },
     {
@@ -198,7 +200,8 @@
       "scope": "graduate",
       "labIds": [
         "LAB-01",
-        "LAB-09"
+        "LAB-09",
+        "LAB-25"
       ]
     },
     {
@@ -533,7 +536,8 @@
         "LAB-01",
         "LAB-02",
         "LAB-09",
-        "LAB-10"
+        "LAB-10",
+        "LAB-27"
       ]
     },
     {
@@ -980,6 +984,58 @@
         "P4-610",
         "P4-614",
         "P4-619"
+      ]
+    },
+    {
+      "id": "LAB-25",
+      "chartId": "SEC-30",
+      "titleZh": "10-K 与 XBRL：公司财报核对与归一化",
+      "titleEn": "10-K and XBRL: company filing verification and normalisation",
+      "focusZh": "财报核对与归一化",
+      "focusEn": "Filing verification and normalisation",
+      "snapshot": "data/lab-snapshots/2026-12-29/companies-30.json",
+      "markdown": "docs/data-verification/labs/LAB-25.md",
+      "courses": [
+        "M3-507"
+      ]
+    },
+    {
+      "id": "LAB-26",
+      "chartId": "CHART-010",
+      "titleZh": "宏观数据 vintage：修订、缺失月份与口径",
+      "titleEn": "Macro data vintages: revisions, missing months and definitions",
+      "focusZh": "数据 vintage 与缺失值",
+      "focusEn": "Vintages and missing values",
+      "snapshot": "data/snapshots/2026-12-29/major-economies-cpi.json",
+      "markdown": "docs/data-verification/labs/LAB-26.md",
+      "courses": [
+        "M3-504"
+      ]
+    },
+    {
+      "id": "LAB-27",
+      "chartId": "CHART-001",
+      "titleZh": "组合风险：期限结构、相关性与 VaR",
+      "titleEn": "Portfolio risk: yield curve, correlation and VaR",
+      "focusZh": "利率风险与相关性",
+      "focusEn": "Rate risk and correlation",
+      "snapshot": "data/snapshots/2026-12-29/treasury-yield-curve.json",
+      "markdown": "docs/data-verification/labs/LAB-27.md",
+      "courses": [
+        "P4-618"
+      ]
+    },
+    {
+      "id": "LAB-28",
+      "chartId": "CHART-012",
+      "titleZh": "回测稳健性：样本外、成本与参数扰动",
+      "titleEn": "Backtest robustness: out-of-sample, costs and parameter perturbation",
+      "focusZh": "回测稳健性",
+      "focusEn": "Backtest robustness",
+      "snapshot": "data/snapshots/2026-12-29/corn-wti.json",
+      "markdown": "docs/data-verification/labs/LAB-28.md",
+      "courses": [
+        "FIN-304"
       ]
     }
   ]

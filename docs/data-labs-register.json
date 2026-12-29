@@ -1,9 +1,9 @@
 {
   "schema": "data-labs-register/v1",
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-29",
   "stats": {
-    "labs": 24,
-    "chartsUsed": 12
+    "labs": 28,
+    "chartsUsed": 13
   },
   "labs": [
     {
@@ -245,6 +245,46 @@
       "focusEn": "Visual replication and robustness checks",
       "snapshot": "data/snapshots/2026-10-30/corn-wti.json",
       "markdown": "docs/data-verification/labs/LAB-24.md"
+    },
+    {
+      "id": "LAB-25",
+      "chartId": "SEC-30",
+      "titleZh": "10-K 与 XBRL：公司财报核对与归一化",
+      "titleEn": "10-K and XBRL: company filing verification and normalisation",
+      "focusZh": "财报核对与归一化",
+      "focusEn": "Filing verification and normalisation",
+      "snapshot": "data/lab-snapshots/2026-12-29/companies-30.json",
+      "markdown": "docs/data-verification/labs/LAB-25.md"
+    },
+    {
+      "id": "LAB-26",
+      "chartId": "CHART-010",
+      "titleZh": "宏观数据 vintage：修订、缺失月份与口径",
+      "titleEn": "Macro data vintages: revisions, missing months and definitions",
+      "focusZh": "数据 vintage 与缺失值",
+      "focusEn": "Vintages and missing values",
+      "snapshot": "data/snapshots/2026-12-29/major-economies-cpi.json",
+      "markdown": "docs/data-verification/labs/LAB-26.md"
+    },
+    {
+      "id": "LAB-27",
+      "chartId": "CHART-001",
+      "titleZh": "组合风险：期限结构、相关性与 VaR",
+      "titleEn": "Portfolio risk: yield curve, correlation and VaR",
+      "focusZh": "利率风险与相关性",
+      "focusEn": "Rate risk and correlation",
+      "snapshot": "data/snapshots/2026-12-29/treasury-yield-curve.json",
+      "markdown": "docs/data-verification/labs/LAB-27.md"
+    },
+    {
+      "id": "LAB-28",
+      "chartId": "CHART-012",
+      "titleZh": "回测稳健性：样本外、成本与参数扰动",
+      "titleEn": "Backtest robustness: out-of-sample, costs and parameter perturbation",
+      "focusZh": "回测稳健性",
+      "focusEn": "Backtest robustness",
+      "snapshot": "data/snapshots/2026-12-29/corn-wti.json",
+      "markdown": "docs/data-verification/labs/LAB-28.md"
     }
   ]
 }
