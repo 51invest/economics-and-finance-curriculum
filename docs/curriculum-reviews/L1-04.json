@@ -1,7 +1,7 @@
 {
   "schema": "curriculum-review/v1",
   "courseId": "L1-04",
-  "reviewedAt": "2026-12-20",
+  "reviewedAt": "2026-12-31",
   "reviewMode": "ai-only",
   "reviewer": "51invest AI Editorial Desk (AI)",
   "humanReviewer": null,
@@ -52,5 +52,30 @@
     }
   ],
   "statementZh": "本课程由 51invest AI 编辑部按六轮 AI 审校流程完成自检；没有真人同行评议或外部签字，不提供学位、学分或认证。",
-  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification."
+  "statementEn": "This course passed a six-pass AI-only editorial self-review by the 51invest AI Editorial Desk; it has no human peer review or external sign-off and offers no degree, credit or certification.",
+  "deepReview": {
+    "reviewedAt": "2026-12-31",
+    "mode": "ai-only",
+    "reviewer": "Doubao (AI)",
+    "protocol": "docs/118-r94c-deep-review-2026-12-31.md（两轮独立 AI-only 深度复核；humanSignoff 保持 pending）",
+    "passes": [
+      {
+        "id": "D1",
+        "name": "课程结构、题库与证据摘要核验",
+        "method": "script+AI",
+        "checkedAt": "2026-12-31",
+        "evidence": "8 讲双语文件齐全（8/8），题库 16 道，图片 6 张，必修 6 轮记录齐全，evidenceDigest 重算一致。"
+      },
+      {
+        "id": "D2",
+        "name": "双语覆盖与声明复检",
+        "method": "AI-only",
+        "checkedAt": "2026-12-31",
+        "evidence": "中英讲次正文合计 12079 字符 / 3641 词；未发现学历或合作办学表述；仍为 AI-only，无真人签字。"
+      }
+    ],
+    "residualRisks": [
+      "AI-only 复核，无外部同行评议；非学历课程，不提供学位、学分或认证。"
+    ]
+  }
 }
