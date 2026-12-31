@@ -330,7 +330,12 @@
         "PH-HIS-005-01",
         "PH-HIS-006-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-001",
+        "ECO-002",
+        "ECO-003",
+        "ECO-004"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -596,7 +601,10 @@
         "PH-HIS-008-02",
         "PH-HIS-008-03"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-025",
+        "RES-028"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -862,7 +870,11 @@
         "PH-HIS-038-01",
         "PH-HIS-045-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-009",
+        "RES-010",
+        "RES-001"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -1134,7 +1146,10 @@
         "PH-HIS-009-01",
         "PH-HIS-026-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-025",
+        "RES-028"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -1400,7 +1415,11 @@
         "PH-HIS-037-02",
         "PH-ECO-001-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-034",
+        "RES-024",
+        "RES-008"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -1673,7 +1692,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-034",
+        "RES-044",
+        "RES-024",
+        "RES-008"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -1947,7 +1971,12 @@
         "PH-ECO-018-01",
         "PH-ECO-025-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-005",
+        "ECO-006",
+        "ECO-007",
+        "ECO-008"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -2215,7 +2244,12 @@
         "PH-ECO-019-01",
         "PH-ECO-064-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-011",
+        "ECO-012",
+        "ECO-018",
+        "ECO-013"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -2483,7 +2517,12 @@
         "PH-FIN-031-01",
         "PH-ECO-067-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-013",
+        "RES-031",
+        "RES-039",
+        "RES-015"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -2757,7 +2796,11 @@
         "PH-HIS-007-03",
         "PH-HIS-029-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-025",
+        "ECO-034",
+        "ECO-062"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -3025,7 +3068,12 @@
         "PH-ECO-052-01",
         "PH-ECO-062-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-009",
+        "ECO-036",
+        "ECO-061",
+        "ECO-027"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -3293,7 +3341,12 @@
         "PH-HIS-031-02",
         "PH-FIN-033-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-010",
+        "ECO-038",
+        "ECO-049",
+        "ECO-040"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -3562,7 +3615,12 @@
         "PH-HIS-028-02",
         "PH-INV-026-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-026",
+        "ECO-033",
+        "ECO-066",
+        "ECO-014"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -3830,7 +3888,12 @@
         "PH-INV-017-01",
         "PH-INV-029-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-024",
+        "ECO-042",
+        "ECO-067",
+        "ECO-017"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -4098,7 +4161,13 @@
         "PH-ECO-053-01",
         "PH-ECO-032-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-023",
+        "ECO-041",
+        "ECO-052",
+        "ECO-021",
+        "ECO-022"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -4367,7 +4436,11 @@
         "PH-HIS-003-03",
         "PH-ECO-002-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-030",
+        "ECO-046",
+        "ECO-057"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -4636,7 +4709,13 @@
         "PH-FIN-029-02",
         "PH-FIN-003-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-001",
+        "FIN-004",
+        "FIN-005",
+        "FIN-006",
+        "ECO-019"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -4904,7 +4983,12 @@
         "PH-ECO-032-02",
         "PH-FIN-026-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-016",
+        "FIN-021",
+        "FIN-022",
+        "FIN-023"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -5172,7 +5256,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-013",
+        "FIN-014",
+        "FIN-015",
+        "FIN-043"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -5441,7 +5530,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-019",
+        "RES-030",
+        "RES-042",
+        "RES-039"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -5716,7 +5810,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-020",
+        "ECO-040",
+        "ECO-065",
+        "ECO-049"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -5985,7 +6084,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-028",
+        "FIN-036",
+        "ECO-021",
+        "ECO-022",
+        "ECO-053"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -6253,7 +6358,11 @@
         "PH-ECO-032-02",
         "PH-ECO-034-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-005",
+        "ECO-006",
+        "ECO-008"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -6521,7 +6630,12 @@
         "PH-HIS-017-01",
         "PH-HIS-018-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-011",
+        "ECO-012",
+        "ECO-013",
+        "ECO-014"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -6791,7 +6905,12 @@
         "PH-ECO-053-01",
         "PH-ECO-064-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-008",
+        "ECO-009",
+        "ECO-010",
+        "ECO-036"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -7061,7 +7180,12 @@
         "PH-FIN-033-01",
         "PH-ECO-067-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-011",
+        "ECO-018",
+        "ECO-019",
+        "ECO-020"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -7329,7 +7453,12 @@
         "PH-FIN-020-02",
         "PH-FIN-044-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-017",
+        "FIN-020",
+        "FIN-018",
+        "FIN-019"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -7597,7 +7726,12 @@
         "PH-FIN-040-01",
         "PH-FIN-060-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-025",
+        "FIN-033",
+        "FIN-009",
+        "FIN-011"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -7863,7 +7997,12 @@
         "PH-HIS-003-03",
         "PH-HIS-004-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "HIS-001",
+        "HIS-002",
+        "HIS-010",
+        "HIS-011"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -8132,7 +8271,12 @@
         "PH-ECO-025-01",
         "PH-ECO-032-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-009",
+        "RES-010",
+        "RES-011",
+        "RES-012"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -8405,7 +8549,12 @@
         "PH-INV-007-01",
         "PH-FIN-049-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-013",
+        "RES-031",
+        "RES-014",
+        "RES-015"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -8678,7 +8827,13 @@
         "PH-MKT-008-01",
         "PH-HIS-017-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-001",
+        "FIN-002",
+        "FIN-003",
+        "FIN-004",
+        "FIN-005"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -8947,7 +9102,11 @@
         "PH-MKT-008-01",
         "PH-FIN-003-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "HIS-004",
+        "HIS-005",
+        "HIS-006"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -9216,7 +9375,11 @@
         "PH-FIN-029-02",
         "PH-MKT-008-02"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-025",
+        "ECO-034",
+        "ECO-062"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -9485,7 +9648,12 @@
         "PH-FIN-026-01",
         "PH-HIS-026-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-010",
+        "ECO-038",
+        "ECO-049",
+        "ECO-020"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -9753,7 +9921,12 @@
         "PH-ECO-053-01",
         "PH-ECO-048-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-030",
+        "ECO-046",
+        "INV-023",
+        "INV-034"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -10022,7 +10195,12 @@
         "PH-ECO-032-02",
         "PH-ECO-064-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-023",
+        "ECO-041",
+        "ECO-021",
+        "ECO-022"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -10290,7 +10468,11 @@
         "PH-HIS-005-01",
         "PH-ECO-002-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-008",
+        "RES-029",
+        "RES-043"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -10563,7 +10745,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-010",
+        "ECO-038",
+        "ECO-049",
+        "HIS-039"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -10834,7 +11021,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-034",
+        "ECO-062",
+        "ECO-047",
+        "ECO-095",
+        "ECO-036"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -11107,7 +11300,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-015",
+        "ECO-016",
+        "ECO-018",
+        "ECO-017",
+        "ECO-037"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -11378,7 +11577,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-017",
+        "ECO-037",
+        "ECO-064",
+        "FIN-038"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -11652,7 +11856,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-039",
+        "RES-065",
+        "RES-079",
+        "RES-040",
+        "RES-066"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -11926,7 +12136,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-016",
+        "RES-017",
+        "RES-018",
+        "RES-026",
+        "RES-032"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -12200,7 +12416,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-013",
+        "FIN-014",
+        "FIN-015",
+        "FIN-073",
+        "FIN-074"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -12473,7 +12695,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-030",
+        "FIN-038",
+        "FIN-050",
+        "FIN-069"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -12748,7 +12975,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-030",
+        "RES-042",
+        "RES-064",
+        "FIN-043"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -13023,7 +13255,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-028",
+        "FIN-036",
+        "FIN-048",
+        "ECO-022"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -13296,7 +13533,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-042",
+        "ECO-067",
+        "ECO-071",
+        "HIS-032"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -13570,7 +13812,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "HIS-011",
+        "HIS-012",
+        "HIS-083",
+        "HIS-032",
+        "HIS-080"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -13843,7 +14091,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-027",
+        "ECO-054",
+        "ECO-091",
+        "ECO-102"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -14116,7 +14369,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-029",
+        "ECO-045",
+        "ECO-056",
+        "ECO-103",
+        "ECO-070"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -14390,7 +14649,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-025",
+        "ECO-034",
+        "ECO-062",
+        "ECO-047"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -14661,7 +14925,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-062",
+        "ECO-054",
+        "RES-076",
+        "ECO-025"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -14932,7 +15201,14 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-018",
+        "ECO-080",
+        "ECO-086",
+        "ECO-037",
+        "ECO-064",
+        "ECO-083"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -15204,7 +15480,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-086",
+        "ECO-099",
+        "FIN-030",
+        "FIN-038",
+        "ECO-098"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -15477,7 +15759,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-040",
+        "RES-055",
+        "RES-066",
+        "RES-067",
+        "RES-068"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -15751,7 +16039,14 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-032",
+        "RES-056",
+        "RES-058",
+        "RES-070",
+        "RES-073",
+        "RES-074"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -16026,7 +16321,14 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-024",
+        "RES-034",
+        "RES-044",
+        "RES-061",
+        "RES-082",
+        "RES-081"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -16300,7 +16602,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-074",
+        "FIN-066",
+        "FIN-067",
+        "FIN-073",
+        "INV-081"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -16574,7 +16882,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "FIN-071",
+        "FIN-054",
+        "FIN-058",
+        "FIN-090",
+        "FIN-069"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -16849,7 +17163,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "ECO-042",
+        "ECO-067",
+        "ECO-071",
+        "HIS-070"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -17123,7 +17442,13 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "HIS-003",
+        "HIS-028",
+        "HIS-005",
+        "HIS-006",
+        "HIS-007"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -17398,7 +17723,12 @@
         "PH-ECO-021-02",
         "PH-ECO-019-01"
       ],
-      "articleIds": [],
+      "articleIds": [
+        "RES-024",
+        "RES-034",
+        "RES-044",
+        "RES-081"
+      ],
       "review": {
         "mode": "ai-only",
         "reviewer": "51invest AI Editorial Desk (AI)",
@@ -17731,7 +18061,14 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-613; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "RES-070",
+        "RES-061",
+        "RES-081",
+        "RES-075",
+        "ECO-073"
+      ]
     },
     {
       "id": "P4-614",
@@ -18005,7 +18342,14 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-614; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "ECO-045",
+        "ECO-056",
+        "ECO-103",
+        "FIN-061",
+        "ECO-070"
+      ]
     },
     {
       "id": "P4-615",
@@ -18279,7 +18623,14 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-615; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "ECO-027",
+        "ECO-054",
+        "ECO-073",
+        "ECO-100",
+        "ECO-102"
+      ]
     },
     {
       "id": "P4-616",
@@ -18553,7 +18904,13 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-616; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "ECO-074",
+        "ECO-033",
+        "ECO-090",
+        "RES-046"
+      ]
     },
     {
       "id": "P4-617",
@@ -18827,7 +19184,14 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-617; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "INV-024",
+        "INV-035",
+        "INV-049",
+        "INV-088",
+        "FIN-027"
+      ]
     },
     {
       "id": "P4-618",
@@ -19102,7 +19466,14 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-618; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "FIN-038",
+        "FIN-050",
+        "FIN-069",
+        "FIN-087",
+        "INV-090"
+      ]
     },
     {
       "id": "P4-619",
@@ -19376,7 +19747,14 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-619; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "ECO-032",
+        "ECO-048",
+        "ECO-097",
+        "ECO-041",
+        "FIN-070"
+      ]
     },
     {
       "id": "P4-620",
@@ -19650,7 +20028,13 @@
         "findings": [
           "Reviewed all 8 sessions and 16 assessment items for P4-620; formulas use KaTeX-compatible LaTeX; six AI-only passes recorded; human sign-off is not claimed."
         ]
-      }
+      },
+      "articleIds": [
+        "RES-024",
+        "RES-034",
+        "RES-082",
+        "RES-081"
+      ]
     }
   ],
   "fields": [
@@ -22593,6 +22977,9 @@
     "fields": 16,
     "dataLabs": 28,
     "dataLabCourses": 42,
-    "graduateDataLabCourses": 34
-  }
+    "graduateDataLabCourses": 34,
+    "articleBridges": 72,
+    "bridgedArticlesUnique": 180
+  },
+  "updatedAt": "2026-12-31"
 }
